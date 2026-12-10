@@ -3,8 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="문제 정의부터 평가 기준 설계, 배포까지 직접 해 본 프로젝트를 정리했습니다. 대표 프로젝트: 어디있지?, Sign: 사인해 주세요">
+<link rel="canonical" href="https://sblim-portfolio.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://sblim-portfolio.vercel.app/">
+<meta property="og:site_name" content="임성범 포트폴리오">
+<meta property="og:title" content="임성범 | Product Owner 포트폴리오">
+<meta property="og:description" content="문제 정의부터 평가 기준 설계, 배포까지 직접 해 본 프로젝트를 정리했습니다. 대표 프로젝트: 어디있지?, Sign: 사인해 주세요">
+<meta property="og:image" content="https://sblim-portfolio.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="임성범, Product Owner 포트폴리오">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="임성범 | Product Owner 포트폴리오">
+<meta name="twitter:description" content="문제 정의부터 평가 기준 설계, 배포까지 직접 해 본 프로젝트를 정리했습니다. 대표 프로젝트: 어디있지?, Sign: 사인해 주세요">
+<meta name="twitter:image" content="https://sblim-portfolio.vercel.app/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5fd1'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EC%9E%84%3C/text%3E%3C/svg%3E">
 <meta name="color-scheme" content="light only">
-<title>임성범 포트폴리오</title>
+<title>임성범 | Product Owner 포트폴리오</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -212,6 +229,19 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
   .step.open,.mine,.flow .box,.pair .box{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+
+<style>
+/* 휴대폰: 표를 행마다 카드로 쌓아 옆으로 밀지 않아도 다 보이게 */
+@media (max-width:600px){
+  .scroll table:not(.fit){min-width:0}
+  .scroll table:not(.fit) thead{display:none}
+  .scroll table:not(.fit),.scroll table:not(.fit) tbody,.scroll table:not(.fit) tr{display:block;width:100%}
+  .scroll table:not(.fit) tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+  .scroll table:not(.fit) th,.scroll table:not(.fit) td{display:block;width:auto;padding:2px 0;border:0;white-space:normal}
+  .scroll table:not(.fit) tbody > tr > :first-child{font-weight:700;padding-bottom:4px}
+  .scroll table:not(.fit) [data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:.8125rem;font-weight:700;color:var(--ink-2);margin-top:6px}
+}
+</style>
 </head>
 <body>
 
@@ -386,11 +416,11 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">확인할 것</th><th scope="col">재는 방법</th><th scope="col">성공 기준</th></tr></thead>
             <tbody>
-              <tr><th scope="row">다르게 물어도 찾아 주는가</th><td>찾기 질문 30건 중 정답 칸을 맞힌 비율</td><td class="num">85% 이상</td></tr>
-              <tr><th scope="row">없는 물건을 지어내지 않는가</th><td>기록에 없는 물건을 물었을 때 있다고 답한 횟수</td><td class="num">0건</td></tr>
-              <tr><th scope="row">사진에서 물건을 알아보는가</th><td>서랍 사진 10장에서 보이는 물건을 찾아낸 비율</td><td class="num">80% 이상</td></tr>
-              <tr><th scope="row">기록 비용이 감당할 만한가</th><td>칸 1개를 기록할 때 드는 AI 비용</td><td class="num">1센트 이하</td></tr>
-              <tr><th scope="row">검색 비용이 감당할 만한가</th><td>기록 전체를 AI에 넣어 묻는 방식과 비교한 검색 1회 비용</td><td class="num">70% 이상 절감</td></tr>
+              <tr><th data-label="확인할 것" scope="row">다르게 물어도 찾아 주는가</th><td data-label="재는 방법">찾기 질문 30건 중 정답 칸을 맞힌 비율</td><td data-label="성공 기준" class="num">85% 이상</td></tr>
+              <tr><th data-label="확인할 것" scope="row">없는 물건을 지어내지 않는가</th><td data-label="재는 방법">기록에 없는 물건을 물었을 때 있다고 답한 횟수</td><td data-label="성공 기준" class="num">0건</td></tr>
+              <tr><th data-label="확인할 것" scope="row">사진에서 물건을 알아보는가</th><td data-label="재는 방법">서랍 사진 10장에서 보이는 물건을 찾아낸 비율</td><td data-label="성공 기준" class="num">80% 이상</td></tr>
+              <tr><th data-label="확인할 것" scope="row">기록 비용이 감당할 만한가</th><td data-label="재는 방법">칸 1개를 기록할 때 드는 AI 비용</td><td data-label="성공 기준" class="num">1센트 이하</td></tr>
+              <tr><th data-label="확인할 것" scope="row">검색 비용이 감당할 만한가</th><td data-label="재는 방법">기록 전체를 AI에 넣어 묻는 방식과 비교한 검색 1회 비용</td><td data-label="성공 기준" class="num">70% 이상 절감</td></tr>
             </tbody>
           </table>
         </div>
@@ -411,10 +441,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">질문 유형</th><th scope="col">확인하려는 것</th></tr></thead>
             <tbody>
-              <tr><th scope="row">다른 이름</th><td>저장된 이름과 다른 말로 물어도 찾는지 (예: ‘줄자’를 ‘길이 재는 것’으로 물음)</td></tr>
-              <tr><th scope="row">작은 물건</th><td>사진에서 작게 찍힌 물건도 찾는지</td></tr>
-              <tr><th scope="row">상자·파우치 안</th><td>겉에서 보이지 않는 물건도 찾는지</td></tr>
-              <tr><th scope="row">없는 물건</th><td>기록에 없는 물건을 물었을 때 없다고 답하는지</td></tr>
+              <tr><th data-label="질문 유형" scope="row">다른 이름</th><td data-label="확인하려는 것">저장된 이름과 다른 말로 물어도 찾는지 (예: ‘줄자’를 ‘길이 재는 것’으로 물음)</td></tr>
+              <tr><th data-label="질문 유형" scope="row">작은 물건</th><td data-label="확인하려는 것">사진에서 작게 찍힌 물건도 찾는지</td></tr>
+              <tr><th data-label="질문 유형" scope="row">상자·파우치 안</th><td data-label="확인하려는 것">겉에서 보이지 않는 물건도 찾는지</td></tr>
+              <tr><th data-label="질문 유형" scope="row">없는 물건</th><td data-label="확인하려는 것">기록에 없는 물건을 물었을 때 없다고 답하는지</td></tr>
             </tbody>
           </table>
         </div>
@@ -472,10 +502,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">검색 방식</th><th scope="col">정답 칸을 맞힌 비율</th><th scope="col">검색 1회 비용</th></tr></thead>
             <tbody>
-              <tr><th scope="row">① 키워드 검색</th><td class="num">66.7% (20/30)</td><td class="num">$0</td></tr>
-              <tr><th scope="row">② 기록 전체를 AI에 넣어 묻기</th><td class="num">100%</td><td class="num">$0.00061</td></tr>
-              <tr><th scope="row">③ 관련 있는 기록만 골라 AI에 묻기</th><td class="num">96.7%</td><td class="num">$0.000143</td></tr>
-              <tr><th scope="row">④ ③에 규칙 한 줄 추가</th><td class="num">100%</td><td class="num">$0.000147</td></tr>
+              <tr><th data-label="검색 방식" scope="row">① 키워드 검색</th><td data-label="정답 칸을 맞힌 비율" class="num">66.7% (20/30)</td><td data-label="검색 1회 비용" class="num">$0</td></tr>
+              <tr><th data-label="검색 방식" scope="row">② 기록 전체를 AI에 넣어 묻기</th><td data-label="정답 칸을 맞힌 비율" class="num">100%</td><td data-label="검색 1회 비용" class="num">$0.00061</td></tr>
+              <tr><th data-label="검색 방식" scope="row">③ 관련 있는 기록만 골라 AI에 묻기</th><td data-label="정답 칸을 맞힌 비율" class="num">96.7%</td><td data-label="검색 1회 비용" class="num">$0.000143</td></tr>
+              <tr><th data-label="검색 방식" scope="row">④ ③에 규칙 한 줄 추가</th><td data-label="정답 칸을 맞힌 비율" class="num">100%</td><td data-label="검색 1회 비용" class="num">$0.000147</td></tr>
             </tbody>
           </table>
         </div>
@@ -489,11 +519,11 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">확인할 것</th><th scope="col">성공 기준</th><th scope="col">결과</th><th scope="col">판정</th></tr></thead>
             <tbody>
-              <tr><th scope="row">다르게 물어도 찾아 주는가</th><td class="num">85% 이상</td><td class="num">100%</td><td>달성</td></tr>
-              <tr><th scope="row">없는 물건을 지어내지 않는가</th><td class="num">0건</td><td class="num">0건</td><td>달성</td></tr>
-              <tr><th scope="row">사진에서 물건을 알아보는가</th><td class="num">80% 이상</td><td class="num">77.2% (61/79)</td><td>미달</td></tr>
-              <tr><th scope="row">기록 비용</th><td class="num">1센트 이하</td><td class="num">0.55센트</td><td>달성</td></tr>
-              <tr><th scope="row">검색 비용</th><td class="num">70% 이상 절감</td><td class="num">75.9% 절감</td><td>달성</td></tr>
+              <tr><th data-label="확인할 것" scope="row">다르게 물어도 찾아 주는가</th><td data-label="성공 기준" class="num">85% 이상</td><td data-label="결과" class="num">100%</td><td data-label="판정">달성</td></tr>
+              <tr><th data-label="확인할 것" scope="row">없는 물건을 지어내지 않는가</th><td data-label="성공 기준" class="num">0건</td><td data-label="결과" class="num">0건</td><td data-label="판정">달성</td></tr>
+              <tr><th data-label="확인할 것" scope="row">사진에서 물건을 알아보는가</th><td data-label="성공 기준" class="num">80% 이상</td><td data-label="결과" class="num">77.2% (61/79)</td><td data-label="판정">미달</td></tr>
+              <tr><th data-label="확인할 것" scope="row">기록 비용</th><td data-label="성공 기준" class="num">1센트 이하</td><td data-label="결과" class="num">0.55센트</td><td data-label="판정">달성</td></tr>
+              <tr><th data-label="확인할 것" scope="row">검색 비용</th><td data-label="성공 기준" class="num">70% 이상 절감</td><td data-label="결과" class="num">75.9% 절감</td><td data-label="판정">달성</td></tr>
             </tbody>
           </table>
         </div>
@@ -554,9 +584,9 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">뺀 것</th><th scope="col">이유</th><th scope="col">그 뒤</th></tr></thead>
             <tbody>
-              <tr><th scope="row">모바일</th><td>PC 조작을 먼저 완성</td><td>미지원</td></tr>
-              <tr><th scope="row">미니게임</th><td>빠른 배포와 유저 피드백이 우선</td><td>테스트 뒤 게임 속 휴대폰에 미니게임 추가</td></tr>
-              <tr><th scope="row">학습 효과 측정</th><td>게임의 몰입도를 먼저 확인</td><td>미측정</td></tr>
+              <tr><th data-label="뺀 것" scope="row">모바일</th><td data-label="이유">PC 조작을 먼저 완성</td><td data-label="그 뒤">미지원</td></tr>
+              <tr><th data-label="뺀 것" scope="row">미니게임</th><td data-label="이유">빠른 배포와 유저 피드백이 우선</td><td data-label="그 뒤">테스트 뒤 게임 속 휴대폰에 미니게임 추가</td></tr>
+              <tr><th data-label="뺀 것" scope="row">학습 효과 측정</th><td data-label="이유">게임의 몰입도를 먼저 확인</td><td data-label="그 뒤">미측정</td></tr>
             </tbody>
           </table>
         </div>
@@ -576,10 +606,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">직군</th><th scope="col">지표</th><th scope="col">세는 법</th><th scope="col">목표</th></tr></thead>
             <tbody>
-              <tr><th scope="row">PO</th><td>끝까지 하고 싶은 비율</td><td>“엔딩을 봤어요”나 “시간이 없었어요”를 고른 사람</td><td class="num">60% 이상</td></tr>
-              <tr><th scope="row">개발</th><td>기술 문제를 겪은 비율</td><td>“문제가 없었어요”를 고르지 않은 사람</td><td class="num">30% 이하</td></tr>
-              <tr><th scope="row">디자인</th><td>스스로 진행한 비율</td><td>막힌 곳이 없었거나 잠깐 헤맸지만 스스로 푼 사람</td><td class="num">70% 이상</td></tr>
-              <tr><th scope="row">마케팅</th><td>다시 할 생각이 있는 비율</td><td>“꼭 할 거예요”나 “아마 할 것 같아요”를 고른 사람</td><td class="num">70% 이상</td></tr>
+              <tr><th data-label="직군" scope="row">PO</th><td data-label="지표">끝까지 하고 싶은 비율</td><td data-label="세는 법">“엔딩을 봤어요”나 “시간이 없었어요”를 고른 사람</td><td data-label="목표" class="num">60% 이상</td></tr>
+              <tr><th data-label="직군" scope="row">개발</th><td data-label="지표">기술 문제를 겪은 비율</td><td data-label="세는 법">“문제가 없었어요”를 고르지 않은 사람</td><td data-label="목표" class="num">30% 이하</td></tr>
+              <tr><th data-label="직군" scope="row">디자인</th><td data-label="지표">스스로 진행한 비율</td><td data-label="세는 법">막힌 곳이 없었거나 잠깐 헤맸지만 스스로 푼 사람</td><td data-label="목표" class="num">70% 이상</td></tr>
+              <tr><th data-label="직군" scope="row">마케팅</th><td data-label="지표">다시 할 생각이 있는 비율</td><td data-label="세는 법">“꼭 할 거예요”나 “아마 할 것 같아요”를 고른 사람</td><td data-label="목표" class="num">70% 이상</td></tr>
             </tbody>
           </table>
         </div>
@@ -660,10 +690,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table class="fit">
             <thead><tr><th scope="col">엔딩</th><th scope="col">조건</th></tr></thead>
             <tbody>
-              <tr><th scope="row">휴, 위험했다</th><td>증거를 지키고 신고함</td></tr>
-              <tr><th scope="row">끝내 잡지 못한 범죄조직</th><td>신고했지만 노트북 속 증거가 원격으로 지워짐</td></tr>
-              <tr><th scope="row">서류 위의 주범</th><td>증거를 다 엮지 못했거나 신고하지 않음</td></tr>
-              <tr><th scope="row">공범</th><td>요청 세 가지를 다 넘겼거나 취임 서류에 서명함</td></tr>
+              <tr><th data-label="엔딩" scope="row">휴, 위험했다</th><td data-label="조건">증거를 지키고 신고함</td></tr>
+              <tr><th data-label="엔딩" scope="row">끝내 잡지 못한 범죄조직</th><td data-label="조건">신고했지만 노트북 속 증거가 원격으로 지워짐</td></tr>
+              <tr><th data-label="엔딩" scope="row">서류 위의 주범</th><td data-label="조건">증거를 다 엮지 못했거나 신고하지 않음</td></tr>
+              <tr><th data-label="엔딩" scope="row">공범</th><td data-label="조건">요청 세 가지를 다 넘겼거나 취임 서류에 서명함</td></tr>
             </tbody>
           </table>
         </div>
@@ -701,10 +731,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">지표</th><th scope="col">목표</th><th scope="col">결과</th><th scope="col">판정</th></tr></thead>
             <tbody>
-              <tr><th scope="row">끝까지 하고 싶은 비율</th><td class="num">60% 이상</td><td class="num">43% (3명/7명)</td><td>미달</td></tr>
-              <tr><th scope="row">기술 문제를 겪은 비율</th><td class="num">30% 이하</td><td class="num">71% (5명/7명)</td><td>미달</td></tr>
-              <tr><th scope="row">스스로 진행한 비율</th><td class="num">70% 이상</td><td class="num">57% (4명/7명)</td><td>미달</td></tr>
-              <tr><th scope="row">다시 할 생각이 있는 비율</th><td class="num">70% 이상</td><td class="num">57% (4명/7명)</td><td>미달</td></tr>
+              <tr><th data-label="지표" scope="row">끝까지 하고 싶은 비율</th><td data-label="목표" class="num">60% 이상</td><td data-label="결과" class="num">43% (3명/7명)</td><td data-label="판정">미달</td></tr>
+              <tr><th data-label="지표" scope="row">기술 문제를 겪은 비율</th><td data-label="목표" class="num">30% 이하</td><td data-label="결과" class="num">71% (5명/7명)</td><td data-label="판정">미달</td></tr>
+              <tr><th data-label="지표" scope="row">스스로 진행한 비율</th><td data-label="목표" class="num">70% 이상</td><td data-label="결과" class="num">57% (4명/7명)</td><td data-label="판정">미달</td></tr>
+              <tr><th data-label="지표" scope="row">다시 할 생각이 있는 비율</th><td data-label="목표" class="num">70% 이상</td><td data-label="결과" class="num">57% (4명/7명)</td><td data-label="판정">미달</td></tr>
             </tbody>
           </table>
         </div>
@@ -739,9 +769,9 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
           <table>
             <thead><tr><th scope="col">문제</th><th scope="col">테스트 결과</th><th scope="col">제출 전 조치</th></tr></thead>
             <tbody>
-              <tr><th scope="row">눌리지 않는 업무 카드</th><td>1명이 1일차에 이탈</td><td>수정 완료</td></tr>
-              <tr><th scope="row">시점과 조작</th><td>2명 이탈, 7명 중 6명이 불편 응답</td><td>캐릭터 제자리 회전만 수정. 시점 빠르기와 트랙패드 조작은 미해결</td></tr>
-              <tr><th scope="row">메모 앱의 문장 맞추기</th><td>엔딩을 본 4명 모두 30초 이상 막힘</td><td>문장 노출 순서 조정, 일부 문장을 쉬운 말로 변경</td></tr>
+              <tr><th data-label="문제" scope="row">눌리지 않는 업무 카드</th><td data-label="테스트 결과">1명이 1일차에 이탈</td><td data-label="제출 전 조치">수정 완료</td></tr>
+              <tr><th data-label="문제" scope="row">시점과 조작</th><td data-label="테스트 결과">2명 이탈, 7명 중 6명이 불편 응답</td><td data-label="제출 전 조치">캐릭터 제자리 회전만 수정. 시점 빠르기와 트랙패드 조작은 미해결</td></tr>
+              <tr><th data-label="문제" scope="row">메모 앱의 문장 맞추기</th><td data-label="테스트 결과">엔딩을 본 4명 모두 30초 이상 막힘</td><td data-label="제출 전 조치">문장 노출 순서 조정, 일부 문장을 쉬운 말로 변경</td></tr>
             </tbody>
           </table>
         </div>
@@ -861,10 +891,10 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
       <table>
         <thead><tr><th scope="col">기간</th><th scope="col">이력</th><th scope="col">한 일</th></tr></thead>
         <tbody>
-          <tr><td class="num">2026.10 – 2027.01</td><th scope="row" style="width:auto">원티드 AI 네이티브 커리어 캠프 2기 (수료 예정)</th><td><a href="#eoditji">어디있지?</a>, <a href="#sign">Sign</a></td></tr>
-          <tr><td class="num">2026.02 – 08</td><th scope="row" style="width:auto">K-디지털 트레이닝 Tech 우수 인재 MLOps 과정</th><td><a href="#budgetops">BudgetOps</a>(기말 우수상), <a href="#rag">RAG 챗봇</a>(중간 대상)</td></tr>
-          <tr><td class="num">2022.07 – 12</td><th scope="row" style="width:auto">알체라 FireScout PM Assistant 인턴</th><td>AI 산불 조기 경보 서비스의 탐지 로그 분석</td></tr>
-          <tr><td class="num">2017.03 – 2025.02</td><th scope="row" style="width:auto">중앙대학교 경영학과 졸업</th><td></td></tr>
+          <tr><td data-label="기간" class="num">2026.10 – 2027.01</td><th data-label="이력" scope="row" style="width:auto">원티드 AI 네이티브 커리어 캠프 2기 (수료 예정)</th><td data-label="한 일"><a href="#eoditji">어디있지?</a>, <a href="#sign">Sign</a></td></tr>
+          <tr><td data-label="기간" class="num">2026.02 – 08</td><th data-label="이력" scope="row" style="width:auto">K-디지털 트레이닝 Tech 우수 인재 MLOps 과정</th><td data-label="한 일"><a href="#budgetops">BudgetOps</a>(기말 우수상), <a href="#rag">RAG 챗봇</a>(중간 대상)</td></tr>
+          <tr><td data-label="기간" class="num">2022.07 – 12</td><th data-label="이력" scope="row" style="width:auto">알체라 FireScout PM Assistant 인턴</th><td data-label="한 일">AI 산불 조기 경보 서비스의 탐지 로그 분석</td></tr>
+          <tr><td data-label="기간" class="num">2017.03 – 2025.02</td><th data-label="이력" scope="row" style="width:auto">중앙대학교 경영학과 졸업</th><td data-label="한 일"></td></tr>
         </tbody>
       </table>
     </div>
