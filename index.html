@@ -19,22 +19,25 @@
 <meta name="twitter:title" content="임성범 | Product Owner 포트폴리오">
 <meta name="twitter:description" content="문제 정의부터 평가 기준 설계, 배포까지 직접 해 본 프로젝트를 정리했습니다.">
 <meta name="twitter:image" content="https://sblim-portfolio.vercel.app/og.png?v=2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5fd1'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EC%9E%84%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232130b8'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EC%9E%84%3C/text%3E%3C/svg%3E">
 <meta name="color-scheme" content="light only">
 <title>임성범 | Product Owner 포트폴리오</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/gh/fonts-archive/GmarketSans/GmarketSansBold.woff2">
 <style>
-/* 배치: 흰 바탕의 한 단 문서. 프로젝트마다 왼쪽에 단계 번호와 이름이 세로로 이어지고, 오른쪽에 그 단계의 내용이 온다. */
+/* 배치: 파란 표지 뒤에 흰 바탕의 한 단 문서. 왼쪽 좁은 칸에 이름표(구획 이름, 단계 번호), 오른쪽에 내용이 온다. 제목용 글꼴은 이름, 프로젝트 제목, 큰 수치, 단계 번호에만 쓴다. */
+@font-face{font-family:"Gmarket Sans";font-weight:700;font-style:normal;font-display:swap;src:url("https://cdn.jsdelivr.net/gh/fonts-archive/GmarketSans/GmarketSansBold.woff2") format("woff2"),url("https://cdn.jsdelivr.net/gh/fonts-archive/GmarketSans/GmarketSansBold.woff") format("woff")}
 :root{
   --paper:#ffffff;
   --ink:#1c2026;
   --ink-2:#596270;
-  --rule:#e1e4e9;
+  --rule:#d9dde3;
   --wash:#f4f6f8;
-  --accent:#1f5fd1;
-  --accent-wash:#eaf1fd;
+  --accent:#2130b8;
+  --accent-wash:#eef0fb;
   --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  --display:"Gmarket Sans","Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -65,54 +68,59 @@ img{max-width:100%}
  .top .me{font-weight:800;color:var(--ink);text-decoration:none}
  .top nav{display:flex;gap:4px 20px;flex-wrap:wrap}
  .top nav a{color:var(--ink-2);text-decoration:none;font-size:.9375rem;font-weight:500}
- .top nav a:hover{color:var(--ink)}
+ @media (hover:hover) and (pointer:fine){.top nav a:hover{color:var(--ink)}}
 section[id]{scroll-margin-top:76px}
 
 /* 머리 */
- .hero{padding:72px 0 44px}
- .hero h1{font-size:clamp(2.75rem,7vw,4.25rem);line-height:1.1}
- .hero .role{margin-top:10px;font-size:1.25rem;font-weight:600;color:var(--ink-2)}
+ .hero{padding:104px 0 36px;background:var(--accent);color:#fff}
+ .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(4rem,13vw,8.5rem);line-height:1;letter-spacing:-.03em;margin-left:-.05em}
+ .hero .foot{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-top:56px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35)}
+ .hero .role{font-size:1.25rem;font-weight:600}
+ .hero .contact{margin-top:0}
+ .hero a{color:#fff}
+ .hero a:focus-visible{outline-color:#fff}
  .contact{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin-top:22px;font-size:1rem}
 
 /* 프로젝트 목록 */
  .plist{list-style:none;border-top:2px solid var(--ink)}
  .plist li{border-bottom:1px solid var(--rule)}
- .plist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 32px;align-items:baseline;padding:26px 0;color:var(--ink);text-decoration:none}
- .plist a:hover .name{color:var(--accent)}
- .plist .name{font-size:1.75rem;font-weight:800;line-height:1.3;letter-spacing:-.015em}
+ .plist a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 32px;align-items:baseline;padding:24px 0;color:var(--ink);text-decoration:none}
+ @media (hover:hover) and (pointer:fine){.plist a:hover .name{color:var(--accent)}}
+ .plist .name{font-family:var(--display);font-size:2.125rem;font-weight:700;line-height:1.25;letter-spacing:-.02em}
  .plist .desc{grid-column:1;color:var(--ink-2);font-size:1.0625rem}
  .plist .when{grid-column:2;grid-row:1 / span 2;align-self:center;text-align:right;color:var(--ink-2);font-size:.9375rem;line-height:1.6;white-space:nowrap}
  .plist .when b{display:block;color:var(--ink);font-weight:600}
- .overview{padding:0 0 72px}
- .overview h2{font-size:1.125rem;font-weight:700;margin-bottom:14px}
+ .overview{padding:56px 0 88px}
+ .overview .wrap{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:0 36px;align-items:start}
+ .overview h2{font-size:.9375rem;font-weight:700;color:var(--ink-2);padding-top:30px}
 /* 그 외 프로젝트: 작고 조용하게 */
- .overview .more{margin-top:40px;margin-bottom:8px;font-size:.875rem;font-weight:600;color:var(--ink-2)}
- .plist.minor{border-top:1px solid var(--rule)}
+ .overview .more{margin-top:44px;padding-top:12px;font-size:.875rem;font-weight:600;color:var(--ink-2)}
+ .plist.minor{margin-top:44px;border-top:1px solid var(--rule)}
  .plist.minor a{grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;padding:11px 0}
- .plist.minor .name{font-size:1rem;font-weight:600;line-height:1.6;letter-spacing:0}
+ .plist.minor .name{font-family:var(--font);font-size:1rem;font-weight:600;line-height:1.6;letter-spacing:0}
  .plist.minor .desc{grid-column:2;font-size:.9375rem}
  .plist.minor .when{grid-column:3;grid-row:1;font-size:.875rem}
 
 /* 프로젝트 구획 */
- .proj{padding:72px 0;border-top:2px solid var(--ink)}
- .phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start;margin-bottom:24px}
+ .proj{padding:88px 0 72px;border-top:2px solid var(--ink)}
+ .phead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;align-items:start;margin-bottom:40px}
  .phead.solo{grid-template-columns:minmax(0,1fr)}
- .kind{font-size:.9375rem;font-weight:700;color:var(--accent)}
- .proj h2{font-size:clamp(2.1rem,4.6vw,3rem);line-height:1.2;margin-top:6px}
+ .kind{font-size:.9375rem;font-weight:700;color:var(--ink-2)}
+ .proj h2{font-family:var(--display);font-weight:700;color:var(--accent);font-size:clamp(2.1rem,5vw,3.25rem);line-height:1.15;letter-spacing:-.025em;margin-top:6px}
  .what{font-size:1.1875rem;color:var(--ink-2);margin-top:8px}
  .meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin-top:22px;font-size:1rem}
  .meta dt{color:var(--ink-2)}
  .meta dd{margin:0}
  .links{display:flex;gap:10px 12px;flex-wrap:wrap;margin-top:22px}
- .btn{display:inline-flex;align-items:baseline;gap:6px;padding:7px 15px;border:1px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem;line-height:1.5;background:var(--paper)}
- .btn:hover{background:var(--ink);color:var(--paper)}
+ .btn{display:inline-flex;align-items:baseline;gap:6px;padding:7px 15px;border:1px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem;line-height:1.5;background:var(--paper)}
+ @media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink);color:var(--paper)}}
  .btn small{font-weight:400;font-size:.8125rem}
- .shot img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--rule)}
+ .shot img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid var(--rule)}
 figcaption{color:var(--ink-2);font-size:.9375rem;margin-top:8px;line-height:1.6}
 
 /* 단계: 왼쪽에 번호와 이름, 오른쪽에 내용 */
- .step{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:0 36px;padding:36px 0;border-top:1px solid var(--rule)}
- .rail .no{display:block;font-size:2.25rem;font-weight:800;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+ .step{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:0 36px;padding:40px 0;border-top:1px solid var(--rule)}
+ .rail .no{display:block;font-family:var(--display);font-size:2.75rem;font-weight:700;line-height:.9;color:var(--accent);font-variant-numeric:tabular-nums}
  .rail .lab{display:block;margin-top:10px;font-weight:700;line-height:1.45}
  .cont{display:flex;flex-direction:column;gap:18px;min-width:0}
  .cont h3{font-size:clamp(1.4rem,2.7vw,1.75rem);line-height:1.38}
@@ -120,29 +128,27 @@ figcaption{color:var(--ink-2);font-size:.9375rem;margin-top:8px;line-height:1.6}
  .step.plain{grid-template-columns:minmax(0,1fr)}
 
 /* 수치 줄 */
- .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+ .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;padding:8px 0 4px}
  .figs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
- .fig{padding:18px 22px 20px 0}
- .fig + .fig{border-left:1px solid var(--rule);padding-left:22px}
- .fig .val{font-size:clamp(1.9rem,3.8vw,2.5rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
- .fig .cap{color:var(--ink-2);font-size:.9688rem;line-height:1.6;margin-top:8px}
+ .fig{border-top:1px solid var(--ink);padding-top:14px}
+ .fig .val{font-family:var(--display);font-weight:700;color:var(--accent);font-size:clamp(3rem,6.4vw,4.75rem);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+ .fig .cap{color:var(--ink-2);font-size:.9688rem;line-height:1.6;margin-top:12px}
 
 /* 예상 → 결과 → 정한 것 */
- .flow{display:flex;flex-direction:column;gap:6px}
+ .flow{display:flex;flex-direction:column;border-top:1px solid var(--ink)}
  .flow .box{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:0 20px;align-items:baseline}
  .flow .box .lab2{margin-bottom:0}
- .flow .box{background:var(--wash);border-radius:10px;padding:18px 20px}
- .flow .box.to{background:var(--accent-wash)}
- .flow .arrow{padding-left:calc(20px + 2.6rem);color:var(--ink-2);font-weight:700;line-height:1}
- .flow .arrow::before{content:"↓"}
+ .flow .box{padding:16px 0;border-bottom:1px solid var(--rule)}
+ .flow .box.to{background:var(--accent-wash);border-bottom:0;padding:18px 20px;margin:0 -20px;font-weight:600}
+ .flow .arrow{display:none}
  .pair .box{line-height:1.7}
  .pair .box .lab2{text-align:left}
  .nowrap{white-space:nowrap}
  .lab2{display:block;font-size:.9375rem;font-weight:700;color:var(--ink-2);margin-bottom:6px}
  .to .lab2{color:var(--accent)}
 
- .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
- .pair .box{background:var(--wash);border-radius:10px;padding:18px 20px}
+ .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}
+ .pair .box{border-top:1px solid var(--ink);padding-top:14px}
 
 /* 화면 그림 세 장 */
  .shots3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -164,6 +170,8 @@ th,td{text-align:left;padding:13px 18px 13px 0;border-bottom:1px solid var(--rul
 thead th{font-size:.9375rem;font-weight:700;color:var(--ink-2);border-bottom:2px solid var(--ink);white-space:nowrap}
 tbody th{font-weight:700;width:11.5rem}
  .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+/* 판정 칸은 굵게, 한 줄로 */
+td[data-label="판정"]{font-weight:700;white-space:nowrap}
 
  .pts{list-style:none;display:flex;flex-direction:column;gap:8px;max-width:46rem}
  .pts li{position:relative;padding-left:18px}
@@ -198,10 +206,34 @@ dialog.zoom img{display:block;max-width:96vw;max-height:86vh;width:auto;height:a
 dialog.zoom figcaption{color:#fff;font-size:.9375rem;text-align:center;max-width:60rem;margin:0}
 dialog.zoom .close{position:fixed;top:14px;right:16px;font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:6px 16px;cursor:pointer}
 dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* 움직임: 표지 등장 한 번, 그림 크게 보기 열림, 누름 반응. 그 외에는 움직이지 않는다. */
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
+@keyframes rise{from{opacity:0;transform:translateY(.12em)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fade{from{opacity:0}}
+ .hero h1{animation:rise .7s var(--ease-out) backwards}
+ .hero .foot{animation:wipe .6s var(--ease-out) .1s backwards}
+ .js:not(.ready) .hero h1,.js:not(.ready) .hero .foot{animation-play-state:paused}
+ .top nav a,.plist .name{transition:color .15s ease}
+ .btn{transition:background-color .15s ease,color .15s ease,transform .14s var(--ease-out)}
+ .btn:active{transform:scale(.97)}
+dialog.zoom figure{transition:opacity .2s var(--ease-out),transform .2s var(--ease-out)}
+dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
+@starting-style{
+  dialog.zoom[open] figure{opacity:0;transform:scale(.96)}
+  dialog.zoom[open]::backdrop,dialog.zoom[open] .close{opacity:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero h1,.hero .foot{animation:fade .2s ease backwards}
+  .btn{transition:background-color .15s ease,color .15s ease}
+  .btn:active{transform:none}
+  dialog.zoom figure{transition:opacity .2s ease}
+  @starting-style{dialog.zoom[open] figure{transform:none}}
+}
 @media (min-width:821px){.nbw{white-space:nowrap}}
 @media (max-width:820px){
   .phead,.figs,.figs.two,.pair,.shots3{grid-template-columns:minmax(0,1fr)}
-  .fig + .fig{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+  .fig{padding-bottom:20px}
   .step{grid-template-columns:minmax(0,1fr);gap:12px}
   .shots3.days{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}
   .rail{display:flex;align-items:baseline;gap:10px}
@@ -209,20 +241,29 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
   .rail .lab{margin-top:0}
   .flow .box{grid-template-columns:minmax(0,1fr)}
   .flow .box .lab2{margin-bottom:6px}
-  .flow .arrow{padding-left:20px}
   .plist a,.plist.minor a{grid-template-columns:minmax(0,1fr)}
   .plist .name{font-size:1.5rem}
   .plist.minor .name{font-size:1rem}
   .plist.minor .desc,.plist.minor .when{grid-column:1;grid-row:auto}
   .plist .when{grid-column:1;grid-row:auto;text-align:left;white-space:normal}
   .plist .when b{display:inline;margin-right:.5em}
-  .hero{padding:48px 0 32px}
+  .hero{padding:64px 0 28px}
+  .hero .foot{margin-top:36px}
+  .overview{padding-top:36px}
+  .overview .wrap{grid-template-columns:minmax(0,1fr)}
+  .overview h2{padding-top:0;margin-bottom:14px}
+  .overview .more{margin-top:40px;padding-top:0;margin-bottom:8px}
+  .plist.minor{margin-top:0}
   .proj{padding:52px 0}
   .step.open{padding:24px 20px}
 }
 @media print{
   dialog.zoom{display:none}
   .top{position:static}
+  .hero{background:none;color:var(--ink);padding:40px 0 24px}
+  .hero h1,.hero a{color:var(--accent)}
+  .hero .foot{border-top-color:var(--rule)}
+  .hero h1,.hero .foot{animation:none}
   .proj{padding:40px 0}
   .fig,.flow .box,.pair .box,figure,.mine,.quote,tr,.pts li{break-inside:avoid}
   h2,h3,.rail{break-after:avoid}
@@ -242,6 +283,16 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
   .scroll table:not(.fit) [data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:.8125rem;font-weight:700;color:var(--ink-2);margin-top:6px}
 }
 </style>
+<script>
+/* 표지 등장은 제목 글꼴이 도착한 뒤에 시작한다. 글꼴이 늦으면 0.8초 뒤에 그냥 시작한다. */
+(function(){
+  var d=document.documentElement;
+  d.classList.add('js');
+  function go(){d.classList.add('ready');}
+  try{document.fonts.load('700 1em "Gmarket Sans"','임').then(go,go);}catch(e){go();}
+  setTimeout(go,800);
+})();
+</script>
 </head>
 <body>
 
@@ -262,11 +313,13 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 <section class="hero">
   <div class="wrap">
     <h1>임성범</h1>
-    <p class="role">Product Owner 포트폴리오</p>
-    <ul class="contact">
-      <li><a href="mailto:uniquesb7@gmail.com">uniquesb7@gmail.com</a></li>
-      <li><a href="https://github.com/sblim-ctrl" rel="noopener">github.com/sblim-ctrl</a></li>
-    </ul>
+    <div class="foot">
+      <p class="role">Product Owner 포트폴리오</p>
+      <ul class="contact">
+        <li><a href="mailto:uniquesb7@gmail.com">uniquesb7@gmail.com</a></li>
+        <li><a href="https://github.com/sblim-ctrl" rel="noopener">github.com/sblim-ctrl</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -494,7 +547,7 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
     <div class="step">
       <div class="rail"><span class="no">9</span><span class="lab">결과와 개선</span></div>
       <div class="cont">
-        <h3>정답률 66.7% → 100%, 검색 비용 75.9% 절감</h3>
+        <h3>정답률 66.7% → 100%, 기록 전체를 넣는 방식보다 비용 75.9% 절감</h3>
         <ul class="pts">
           <li>같은 질문 30건으로 검색 방식을 차례로 바꿔 가며 측정</li>
         </ul>
@@ -529,6 +582,17 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
         </div>
         <ul class="pts">
           <li>사진 인식률은 77.2%로 기준 미달, 보완책으로 AI가 놓친 물건은 사용자가 고치고 추가하는 기능 구현</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="rail"><span class="no">10</span><span class="lab">배운 점</span></div>
+      <div class="cont">
+        <h3>다시 한다면 프로토타입부터 만들어 확인</h3>
+        <ul class="pts">
+          <li>사람들이 실제로 사진을 찍어 줄지는 확인하지 못함</li>
+          <li>프로젝트 초반에 주제를 고민하는 데 쓴 시간이 길었음. 다시 한다면 프로토타입부터 만들어 확인할 것</li>
         </ul>
       </div>
     </div>
@@ -684,7 +748,7 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
         <h4>엔딩 4개</h4>
         <ul class="pts">
-          <li>이야기는 한 갈래이고, 선택과 행동이 남긴 기록(경계심, 넘긴 것, 맞춘 문장, 신고)이 엔딩을 가름</li>
+          <li>스토리는 한 갈래이고, 선택과 행동이 남긴 기록(경계심, 넘긴 것, 맞춘 문장, 신고)이 엔딩을 가름</li>
         </ul>
         <div class="scroll">
           <table class="fit">
@@ -746,13 +810,15 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
         <div class="figs">
           <div class="fig"><div class="val">4명</div><div class="cap">엔딩 도달 (7명 중)</div></div>
           <div class="fig"><div class="val">3명</div><div class="cap">중도 이탈 (오류 2명, 조작 불편 1명)</div></div>
-          <div class="fig"><div class="val">0명</div><div class="cap">이야기 때문에 이탈</div></div>
+          <div class="fig"><div class="val">0명</div><div class="cap">스토리 때문에 이탈</div></div>
         </div>
         <div class="quotes">
           <blockquote class="quote"><p>“실화기반인 것 같아서 무서웠고 마음이 아팠고 신기했습니다”</p><cite>엔딩까지 본 응답자</cite></blockquote>
           <blockquote class="quote"><p>“생각보다 현실적이어서 조금 씁쓸하네요”</p><cite>1일차에 그만둔 응답자</cite></blockquote>
         </div>
         <ul class="pts">
+          <li>이탈한 3명은 1일차 2명, 2일차 1명</li>
+          <li>이탈 원인: 업무 카드가 눌리지 않는 오류 1명, 트랙패드에서 시점이 돌지 않음 1명, 조작 불편과 어지러움 1명</li>
           <li>결론: 게임 내 스토리는 유저에게 공감을 얻음, 조작 불편과 오류가 이탈 원인</li>
         </ul>
       </div>
@@ -776,6 +842,20 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
             </tbody>
           </table>
         </div>
+        <ul class="pts">
+          <li>수정 뒤 재측정은 하지 못함</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="rail"><span class="no">7</span><span class="lab">배운 점</span></div>
+      <div class="cont">
+        <h3>행동을 재는 지표는 행동을 묻는 문항으로 계산</h3>
+        <ul class="pts">
+          <li>끝까지 했는지를 알고 싶었는데 지표는 멈춘 이유를 묻는 문항으로 계산하게 설계해, 엔딩을 본 4명 중 1명이 지표에서 빠짐</li>
+          <li>이후에는 행동을 재는 지표는 행동을 묻는 문항으로 계산하고, 멈춘 이유는 그만둔 사람에게만 묻기로 함</li>
+        </ul>
       </div>
     </div>
 
@@ -822,10 +902,17 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
         <h4>검증과 개선</h4>
         <div class="figs">
-          <div class="fig"><div class="val">799건</div><div class="cap">직접 만든 평가 사례</div></div>
+          <div class="fig"><div class="val">799건</div><div class="cap">평가 사례 (프로젝트 종료 뒤 2026.09, Claude Code로 제작)</div></div>
           <div class="fig"><div class="val">96.0%</div><div class="cap">정확도 (799건 중 767건)</div></div>
           <div class="fig"><div class="val">1건</div><div class="cap">오승인 (목표 0건 미달)</div></div>
         </div>
+
+        <h4>배운 점</h4>
+        <ul class="pts">
+          <li>기획 단계에서 AI 에이전트를 충분히 활용할 수 있는 주제인지 검토하지 못해, 활용에 제약이 있는 서비스를 만들게 됨</li>
+          <li>중간에 주제 변경을 제안했으나 개발팀이 일정상 어렵다고 판단해 기존 주제를 유지함</li>
+          <li>만들기 전에 주제부터 충분히 검토해야 함을 배움</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -863,17 +950,8 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 
         <h4>구현</h4>
         <ul class="pts">
-          <li>설정을 바꿔도 답변 적합도가 0.48에서 오르지 않아 검색 구조를 원인으로 판단</li>
+          <li>설정을 바꿔도 답변 적합도가 오르지 않아 검색 구조를 원인으로 판단</li>
           <li>팀과 검색 방식을 변경 (구현은 팀과 분담)</li>
-        </ul>
-
-        <h4>검증과 개선</h4>
-        <div class="figs two">
-          <div class="fig"><div class="val">0.48 → 0.864</div><div class="cap">답변 적합도 (30문항 기준)</div></div>
-          <div class="fig"><div class="val">30 → 700문항</div><div class="cap">평가 문항을 직접 확대해 유형별로 재측정</div></div>
-        </div>
-        <ul class="pts">
-          <li>700문항 재측정으로 약한 유형 파악: 조건이 여러 개 겹친 질문(47%), <span class="nbw">신청 기간이 지난 정책 감지(11%)</span></li>
         </ul>
       </div>
     </div>
@@ -945,6 +1023,5 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
   dlg.addEventListener('close',function(){big.removeAttribute('src');if(last)last.focus();});
 })();
 </script>
-
 </body>
 </html>
