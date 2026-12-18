@@ -24,7 +24,7 @@ export default function Sign() {
             </div>
           </div>
           <figure className="shot">
-            <img src="/img/sign-01.jpg" width="1920" height="1080" alt="Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." tabIndex={0} role="button" aria-label="크게 보기: Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." />{" "}
+            <img loading="lazy" src="/img/sign-01.jpg" width="1920" height="1080" alt="Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." tabIndex={0} role="button" aria-label="크게 보기: Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." />{" "}
             <figcaption>게임 타이틀 그림</figcaption>
           </figure>
         </div>
@@ -159,23 +159,23 @@ export default function Sign() {
             <h4>5일의 흐름</h4>
             <div className="shots3 days ratio">
               <figure className="shot">
-                <img src="/img/sign-02.jpg" width="1280" height="720" alt="게임 화면: 화상 면접에서 면접관의 질문에 대답을 고르는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 화상 면접에서 면접관의 질문에 대답을 고르는 화면." />{" "}
+                <img loading="lazy" src="/img/sign-02.jpg" width="1280" height="720" alt="게임 화면: 화상 면접에서 면접관의 질문에 대답을 고르는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 화상 면접에서 면접관의 질문에 대답을 고르는 화면." />{" "}
                 <figcaption><b>1일차 · 입사</b>화상 면접에서 대답을 고름</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-03.jpg" width="1280" height="720" alt="게임 화면: 노트북으로 회사 이름을 검색했지만 검색 결과가 없다고 나오는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 노트북으로 회사 이름을 검색했지만 검색 결과가 없다고 나오는 화면." />{" "}
+                <img loading="lazy" src="/img/sign-03.jpg" width="1280" height="720" alt="게임 화면: 노트북으로 회사 이름을 검색했지만 검색 결과가 없다고 나오는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 노트북으로 회사 이름을 검색했지만 검색 결과가 없다고 나오는 화면." />{" "}
                 <figcaption><b>2일차 · 흔적</b>검색해도 회사가 나오지 않음</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-04.jpg" width="960" height="400" alt="게임 화면: 팀장에게 뭐라고 답할지 세 가지 가운데 고르는 선택지." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 팀장에게 뭐라고 답할지 세 가지 가운데 고르는 선택지." />{" "}
+                <img loading="lazy" src="/img/sign-04.jpg" width="960" height="400" alt="게임 화면: 팀장에게 뭐라고 답할지 세 가지 가운데 고르는 선택지." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 팀장에게 뭐라고 답할지 세 가지 가운데 고르는 선택지." />{" "}
                 <figcaption><b>3일차 · 감시</b>팀장이 어젯밤의 검색을 알고 있음</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-05.jpg" width="1280" height="720" alt="게임 화면: 휴대폰의 익명 게시판에서 같은 칭찬을 들은 사람들의 글을 검색한 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 휴대폰의 익명 게시판에서 같은 칭찬을 들은 사람들의 글을 검색한 화면." />{" "}
+                <img loading="lazy" src="/img/sign-05.jpg" width="1280" height="720" alt="게임 화면: 휴대폰의 익명 게시판에서 같은 칭찬을 들은 사람들의 글을 검색한 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 휴대폰의 익명 게시판에서 같은 칭찬을 들은 사람들의 글을 검색한 화면." />{" "}
                 <figcaption><b>4일차 · 추리</b>휴대폰으로 찾은 글을 증거로 모음</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-06.jpg" width="1280" height="720" alt="게임 화면: 관리자가 노트북을 원격으로 초기화하는 화면과 남은 시간." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 관리자가 노트북을 원격으로 초기화하는 화면과 남은 시간." />{" "}
+                <img loading="lazy" src="/img/sign-06.jpg" width="1280" height="720" alt="게임 화면: 관리자가 노트북을 원격으로 초기화하는 화면과 남은 시간." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 관리자가 노트북을 원격으로 초기화하는 화면과 남은 시간." />{" "}
                 <figcaption><b>5일차 · 결단</b>노트북이 원격으로 지워지기 전에 공유기를 뽑음</figcaption>
               </figure>
             </div>
@@ -185,23 +185,23 @@ export default function Sign() {
             </ul>
             <div className="shots3 days ratio">
               <figure className="shot">
-                <img src="/img/sign-07.jpg" width="1280" height="720" alt="게임 화면: 메신저에 신분증, 등본, 통장 사본, 졸업증명서를 첨부하는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 메신저에 신분증, 등본, 통장 사본, 졸업증명서를 첨부하는 화면." />{" "}
+                <img loading="lazy" src="/img/sign-07.jpg" width="1280" height="720" alt="게임 화면: 메신저에 신분증, 등본, 통장 사본, 졸업증명서를 첨부하는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 메신저에 신분증, 등본, 통장 사본, 졸업증명서를 첨부하는 화면." />{" "}
                 <figcaption><b>1일차 · 입사 서류</b>서류 네 가지와 서명, 본인 확인 영상을 업무처럼 넘김</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-08.jpg" width="1280" height="720" alt="게임 화면: 내 이름으로 휴대폰 회선이 개통됐다는 안내 우편." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 내 이름으로 휴대폰 회선이 개통됐다는 안내 우편." />{" "}
+                <img loading="lazy" src="/img/sign-08.jpg" width="1280" height="720" alt="게임 화면: 내 이름으로 휴대폰 회선이 개통됐다는 안내 우편." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 내 이름으로 휴대폰 회선이 개통됐다는 안내 우편." />{" "}
                 <figcaption><b>2일차 · 회선 개통</b>만든 적 없는 휴대폰 회선이 내 이름으로 개통됨</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-09.jpg" width="1280" height="720" alt="게임 화면: 은행 앱의 계좌 목록. 내 이름으로 개설된 입출금통장 두 개가 더 있다." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 은행 앱의 계좌 목록. 내 이름으로 개설된 입출금통장 두 개가 더 있다." />{" "}
+                <img loading="lazy" src="/img/sign-09.jpg" width="1280" height="720" alt="게임 화면: 은행 앱의 계좌 목록. 내 이름으로 개설된 입출금통장 두 개가 더 있다." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 은행 앱의 계좌 목록. 내 이름으로 개설된 입출금통장 두 개가 더 있다." />{" "}
                 <figcaption><b>2일차 · 모르는 계좌</b>그 회선으로 본인 인증한 계좌 두 개가 생김</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-10.jpg" width="1280" height="720" alt="게임 화면: 업무 자료의 투자 안내문에 대표이사로 내 이름이 적힌 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 업무 자료의 투자 안내문에 대표이사로 내 이름이 적힌 화면." />{" "}
+                <img loading="lazy" src="/img/sign-10.jpg" width="1280" height="720" alt="게임 화면: 업무 자료의 투자 안내문에 대표이사로 내 이름이 적힌 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 업무 자료의 투자 안내문에 대표이사로 내 이름이 적힌 화면." />{" "}
                 <figcaption><b>3일차 · 대표이사</b>업무 자료의 투자 안내문에 대표이사로 내 이름이 있음</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-11.jpg" width="1280" height="720" alt="게임 화면: 화상 취임식에서 대표이사 취임 승낙서에 서명을 요구하는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 화상 취임식에서 대표이사 취임 승낙서에 서명을 요구하는 화면." />{" "}
+                <img loading="lazy" src="/img/sign-11.jpg" width="1280" height="720" alt="게임 화면: 화상 취임식에서 대표이사 취임 승낙서에 서명을 요구하는 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 화상 취임식에서 대표이사 취임 승낙서에 서명을 요구하는 화면." />{" "}
                 <figcaption><b>5일차 · 취임 승낙서</b>서명을 요구받음. 서명하면 공범 엔딩</figcaption>
               </figure>
             </div>
@@ -247,15 +247,15 @@ export default function Sign() {
             </ul>
             <div className="shots3 ratio">
               <figure className="shot">
-                <img src="/img/sign-12.jpg" width="1280" height="666" alt="게임 화면: 저장된 이름과 이어하기 단추가 보이는 시작 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 저장된 이름과 이어하기 단추가 보이는 시작 화면." />{" "}
+                <img loading="lazy" src="/img/sign-12.jpg" width="1280" height="666" alt="게임 화면: 저장된 이름과 이어하기 단추가 보이는 시작 화면." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 저장된 이름과 이어하기 단추가 보이는 시작 화면." />{" "}
                 <figcaption><b>시작 화면</b>저장된 진행이 있으면 이어하기 표시</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-13.jpg" width="1280" height="806" alt="게임 화면: 업무 프로그램의 메신저에서 팀장이 명단 정리와 본인 확인 영상을 요구한다." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 업무 프로그램의 메신저에서 팀장이 명단 정리와 본인 확인 영상을 요구한다." />{" "}
+                <img loading="lazy" src="/img/sign-13.jpg" width="1280" height="806" alt="게임 화면: 업무 프로그램의 메신저에서 팀장이 명단 정리와 본인 확인 영상을 요구한다." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 업무 프로그램의 메신저에서 팀장이 명단 정리와 본인 확인 영상을 요구한다." />{" "}
                 <figcaption><b>게임 속 업무 프로그램</b>팀장이 명단 정리와 본인 확인 영상을 요구</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/sign-14.jpg" width="1280" height="720" alt="게임 화면: 근무 기간, 모은 증거, 맞춘 문장이 적힌 엔딩 결과 카드." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 근무 기간, 모은 증거, 맞춘 문장이 적힌 엔딩 결과 카드." />{" "}
+                <img loading="lazy" src="/img/sign-14.jpg" width="1280" height="720" alt="게임 화면: 근무 기간, 모은 증거, 맞춘 문장이 적힌 엔딩 결과 카드." tabIndex={0} role="button" aria-label="크게 보기: 게임 화면: 근무 기간, 모은 증거, 맞춘 문장이 적힌 엔딩 결과 카드." />{" "}
                 <figcaption><b>결과 카드</b>신고한 뒤 근무 기간, 모은 증거, 맞춘 문장을 보여 줌</figcaption>
               </figure>
             </div>

@@ -1,4 +1,7 @@
 import type { Metadata, Viewport } from "next";
+import Footer from "@/components/Footer";
+import Top from "@/components/Top";
+import Zoom from "@/components/Zoom";
 import "./globals.css";
 
 const SITE = "https://sblim-portfolio.vercel.app";
@@ -14,13 +17,14 @@ const FONT_CDN = "https://cdn.jsdelivr.net";
 const HERO_READY = `(function(){var d=document.documentElement;d.classList.add('js');function go(){d.classList.add('ready');}try{document.fonts.load('700 1em "Gmarket Sans"','임').then(go,go);}catch(e){go();}setTimeout(go,800);})();`;
 
 export const metadata: Metadata = {
-  title: TITLE,
+  metadataBase: new URL(SITE),
+  // 하위 페이지는 "어디있지? | 임성범 포트폴리오"처럼 붙는다.
+  title: { default: TITLE, template: "%s | 임성범 포트폴리오" },
   description: DESCRIPTION,
-  alternates: { canonical: `${SITE}/` },
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: `${SITE}/`,
     siteName: "임성범 포트폴리오",
     title: TITLE,
     description: DESCRIPTION,
@@ -35,7 +39,7 @@ export const viewport: Viewport = { colorScheme: "only light" };
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // 위 스크립트가 <html>에 class를 붙이므로 서버가 그린 것과 달라도 경고하지 않게 한다.
-    <html lang="ko" data-theme="light" suppressHydrationWarning>
+    <html lang="ko" data-theme="light" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href={FONT_CDN} crossOrigin="anonymous" />
         <link
@@ -51,7 +55,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
         <script dangerouslySetInnerHTML={{ __html: HERO_READY }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <Top />
+        <main>{children}</main>
+        <Footer />
+        <Zoom />
+      </body>
     </html>
   );
 }

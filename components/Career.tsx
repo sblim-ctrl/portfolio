@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Career() {
   return (
     <section className="proj" id="career">
@@ -20,16 +22,12 @@ export default function Career() {
               <tr>
                 <td data-label="기간" className="num">2026.10 – 2027.01</td>
                 <th data-label="이력" scope="row" style={{ width: "auto" }}>원티드 AI 네이티브 커리어 캠프 2기 (수료 예정)</th>
-                <td data-label="한 일"><a href="#eoditji">어디있지?</a>, <a href="#sign">Sign</a></td>
+                <td data-label="한 일"><Link href="/eoditji">어디있지?</Link>, <Link href="/sign">Sign</Link></td>
               </tr>
               <tr>
                 <td data-label="기간" className="num">2026.02 – 08</td>
                 <th data-label="이력" scope="row" style={{ width: "auto" }}>K-디지털 트레이닝 Tech 우수 인재 MLOps 과정</th>
-                <td data-label="한 일">
-                  <a href="#budgetops">BudgetOps</a>
-                  ,{" "}
-                  <a href="#rag">RAG 챗봇</a>
-                </td>
+                <td data-label="한 일"><Link href="/budgetops">BudgetOps</Link></td>
               </tr>
               <tr>
                 <td data-label="기간" className="num">2022.07 – 12</td>

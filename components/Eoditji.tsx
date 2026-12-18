@@ -24,7 +24,7 @@ export default function Eoditji() {
             </div>
           </div>
           <figure className="shot">
-            <img src="/img/eoditji-01.png" width="1200" height="630" alt="어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." />{" "}
+            <img loading="lazy" src="/img/eoditji-01.png" width="1200" height="630" alt="어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." />{" "}
             <figcaption>여권을 물으면 서랍 사진에서 위치를 박스로 표시</figcaption>
           </figure>
         </div>
@@ -245,25 +245,25 @@ export default function Eoditji() {
             </ul>
             <div className="pair shots2">
               <figure className="shot">
-                <img src="/img/eoditji-02.jpg" width="1600" height="878" alt="로그인 후 첫 화면, 엄마 대화 상대. 밝은 바탕에 엄마 얼굴 그림과 손글씨로 '밥은 먹었고? 뭐 찾는 거 있어?'라고 묻는다." tabIndex={0} role="button" aria-label="크게 보기: 로그인 후 첫 화면, 엄마 대화 상대. 밝은 바탕에 엄마 얼굴 그림과 손글씨로 '밥은 먹었고? 뭐 찾는 거 있어?'라고 묻는다." />{" "}
+                <img loading="lazy" src="/img/eoditji-02.jpg" width="1600" height="878" alt="로그인 후 첫 화면, 엄마 대화 상대. 밝은 바탕에 엄마 얼굴 그림과 손글씨로 '밥은 먹었고? 뭐 찾는 거 있어?'라고 묻는다." tabIndex={0} role="button" aria-label="크게 보기: 로그인 후 첫 화면, 엄마 대화 상대. 밝은 바탕에 엄마 얼굴 그림과 손글씨로 '밥은 먹었고? 뭐 찾는 거 있어?'라고 묻는다." />{" "}
                 <figcaption><b>엄마</b>반말, 손글씨, 밝은 바탕</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/eoditji-03.jpg" width="1600" height="878" alt="로그인 후 첫 화면, AI 비서 EODI 대화 상대. 어두운 격자 바탕에 빛나는 원형 표시와 '무엇을 찾아 드릴까요?'라는 질문." tabIndex={0} role="button" aria-label="크게 보기: 로그인 후 첫 화면, AI 비서 EODI 대화 상대. 어두운 격자 바탕에 빛나는 원형 표시와 '무엇을 찾아 드릴까요?'라는 질문." />{" "}
+                <img loading="lazy" src="/img/eoditji-03.jpg" width="1600" height="878" alt="로그인 후 첫 화면, AI 비서 EODI 대화 상대. 어두운 격자 바탕에 빛나는 원형 표시와 '무엇을 찾아 드릴까요?'라는 질문." tabIndex={0} role="button" aria-label="크게 보기: 로그인 후 첫 화면, AI 비서 EODI 대화 상대. 어두운 격자 바탕에 빛나는 원형 표시와 '무엇을 찾아 드릴까요?'라는 질문." />{" "}
                 <figcaption><b>AI 비서 EODI</b>존댓말, 어두운 화면</figcaption>
               </figure>
             </div>
             <div className="shots3">
               <figure className="shot">
-                <img src="/img/eoditji-04.jpg" width="820" height="792" alt="앱 화면: 찍기. 서랍 사진 아래에 AI가 만든 물건 목록 초안이 확실, 추정, 가려짐으로 나뉘어 있다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 찍기. 서랍 사진 아래에 AI가 만든 물건 목록 초안이 확실, 추정, 가려짐으로 나뉘어 있다." />{" "}
+                <img loading="lazy" src="/img/eoditji-04.jpg" width="820" height="792" alt="앱 화면: 찍기. 서랍 사진 아래에 AI가 만든 물건 목록 초안이 확실, 추정, 가려짐으로 나뉘어 있다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 찍기. 서랍 사진 아래에 AI가 만든 물건 목록 초안이 확실, 추정, 가려짐으로 나뉘어 있다." />{" "}
                 <figcaption><b>찍기</b>서랍 한 칸을 찍으면 AI가 물건 목록 초안 작성</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/eoditji-05.jpg" width="816" height="754" alt="앱 화면: 확인하기. 사진 위에 물티슈 위치가 박스로 표시되고 맞아, 여기 아니야 단추가 있다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 확인하기. 사진 위에 물티슈 위치가 박스로 표시되고 맞아, 여기 아니야 단추가 있다." />{" "}
+                <img loading="lazy" src="/img/eoditji-05.jpg" width="816" height="754" alt="앱 화면: 확인하기. 사진 위에 물티슈 위치가 박스로 표시되고 맞아, 여기 아니야 단추가 있다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 확인하기. 사진 위에 물티슈 위치가 박스로 표시되고 맞아, 여기 아니야 단추가 있다." />{" "}
                 <figcaption><b>확인하기</b>물건을 누르면 사진 위에 위치 표시, 틀린 것은 사용자가 수정</figcaption>
               </figure>
               <figure className="shot">
-                <img src="/img/eoditji-06.jpg" width="900" height="834" alt="앱 화면: 찾기. 어깨 안마기를 묻자 흰색 마사지기가 내 방 책상 셋째 서랍에 있다고 답하고 사진 위에 박스를 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 찾기. 어깨 안마기를 묻자 흰색 마사지기가 내 방 책상 셋째 서랍에 있다고 답하고 사진 위에 박스를 보여 준다." />{" "}
+                <img loading="lazy" src="/img/eoditji-06.jpg" width="900" height="834" alt="앱 화면: 찾기. 어깨 안마기를 묻자 흰색 마사지기가 내 방 책상 셋째 서랍에 있다고 답하고 사진 위에 박스를 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 앱 화면: 찾기. 어깨 안마기를 묻자 흰색 마사지기가 내 방 책상 셋째 서랍에 있다고 답하고 사진 위에 박스를 보여 준다." />{" "}
                 <figcaption><b>찾기</b>말로 물으면 칸의 사진과 위치 표시, 기록에 없으면 없다고 답함</figcaption>
               </figure>
             </div>
