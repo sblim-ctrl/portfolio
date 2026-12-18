@@ -42,14 +42,6 @@ export default function Career() {
             </tbody>
           </table>
         </div>
-        <ul className="contact">
-          <li><a href="mailto:uniquesb7@gmail.com">uniquesb7@gmail.com</a></li>
-          <li><a href="https://github.com/sblim-ctrl" rel="noopener">github.com/sblim-ctrl</a></li>
-          <li><a href="https://eoditji.vercel.app" rel="noopener">eoditji.vercel.app</a></li>
-          <li>
-            <a href="https://sign-please.vercel.app" rel="noopener">sign-please.vercel.app</a>
-          </li>
-        </ul>
       </div>
     </section>
   );

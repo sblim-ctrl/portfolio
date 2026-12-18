@@ -9,7 +9,8 @@ export default function Top() {
           <Link href="/eoditji">어디있지?</Link>{" "}
           <Link href="/sign">Sign</Link>{" "}
           <Link href="/budgetops">BudgetOps</Link>{" "}
-          <Link href="/#career">이력</Link>
+          <Link href="/#about">소개</Link>{" "}
+          <Link href="/#contact">연락처</Link>
         </nav>
       </div>
     </header>
