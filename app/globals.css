@@ -46,7 +46,16 @@ section[id]{scroll-margin-top:76px}
 /* 머리 */
  .hero{padding:104px 0 36px;background:var(--accent);color:#fff}
  .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(4rem,13vw,8.5rem);line-height:1;letter-spacing:-.03em;margin-left:-.05em}
- .hero .foot{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-top:56px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35)}
+ .hero .lede{max-width:none;margin-top:28px;font-size:clamp(1.4rem,2.7vw,1.75rem);font-weight:700;line-height:1.38;text-wrap:balance}
+ .hero .foot{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px 24px;margin-top:36px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35)}
+/* 대표 역량: 표지 위에 올린 흰 카드 */
+ .hero .skills{margin-top:40px;padding:22px 26px;border-radius:10px;background:var(--paper);color:var(--ink)}
+ .hero h2{font-size:.9375rem;font-weight:700;color:var(--ink-2)}
+ .hero .caps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;margin-top:10px;font-size:1rem;line-height:1.6;text-wrap:balance}
+ .hero .caps b{display:block;font-size:1.125rem;font-weight:700}
+ .hero .caps span{display:block}
+ .hero .caps a{display:inline-block;font-size:.9375rem;color:var(--accent)}
+ .hero .caps a:focus-visible{outline-color:var(--accent)}
  .hero .role{font-size:1.25rem;font-weight:600}
  .hero .contact{margin-top:0}
  .hero a{color:#fff}
@@ -64,7 +73,15 @@ section[id]{scroll-margin-top:76px}
  .plist .when b{display:block;color:var(--ink);font-weight:600}
  .overview{padding:56px 0 88px}
  .overview .wrap{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:0 36px;align-items:start}
- .overview h2{font-size:.9375rem;font-weight:700;color:var(--ink-2);padding-top:30px}
+ .overview h2{font-size:.9375rem;font-weight:700;color:var(--ink-2);margin-bottom:14px}
+/* 카드 3칸: 세 번째는 최종 프로젝트 자리 */
+ .plist.cards{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:0;text-wrap:balance}
+ .plist.cards li{border-bottom:0}
+ .plist.cards a,.plist.cards .soon{display:flex;flex-direction:column;align-items:stretch;gap:6px;height:100%;padding:24px 26px;border-radius:10px;background:var(--wash)}
+ .plist.cards .thumb{display:block;width:calc(100% + 52px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:-24px -26px 14px;border-radius:10px 10px 0 0}
+ .plist.cards img{border-bottom:1px solid var(--rule)}
+ .plist.cards .when{align-self:auto;margin-top:auto;padding-top:18px;text-align:left}
+ .plist.cards .soon{background:none;border:1px dashed var(--rule);color:var(--ink-2)}
 /* 그 외 프로젝트: 작고 조용하게 */
  .overview .more{margin-top:44px;padding-top:12px;font-size:.875rem;font-weight:600;color:var(--ink-2)}
  .plist.minor{margin-top:44px;border-top:1px solid var(--rule)}
@@ -185,8 +202,8 @@ dialog.zoom .close:focus-visible{outline:2px solid #fff;outline-offset:2px}
 @keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes fade{from{opacity:0}}
  .hero h1{animation:rise .7s var(--ease-out) backwards}
- .hero .foot{animation:wipe .6s var(--ease-out) .1s backwards}
- .js:not(.ready) .hero h1,.js:not(.ready) .hero .foot{animation-play-state:paused}
+ .hero h1 ~ *{animation:wipe .6s var(--ease-out) .1s backwards}
+ .js:not(.ready) .hero h1,.js:not(.ready) .hero h1 ~ *{animation-play-state:paused}
  .top nav a,.plist .name{transition:color .15s ease}
  .btn{transition:background-color .15s ease,color .15s ease,transform .14s var(--ease-out)}
  .btn:active{transform:scale(.97)}
@@ -197,7 +214,7 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   dialog.zoom[open]::backdrop,dialog.zoom[open] .close{opacity:0}
 }
 @media (prefers-reduced-motion:reduce){
-  .hero h1,.hero .foot{animation:fade .2s ease backwards}
+  .hero h1,.hero h1 ~ *{animation:fade .2s ease backwards}
   .btn{transition:background-color .15s ease,color .15s ease}
   .btn:active{transform:none}
   dialog.zoom figure{transition:opacity .2s ease}
@@ -221,10 +238,13 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .plist .when{grid-column:1;grid-row:auto;text-align:left;white-space:normal}
   .plist .when b{display:inline;margin-right:.5em}
   .hero{padding:64px 0 28px}
-  .hero .foot{margin-top:36px}
+  .hero .foot{margin-top:28px}
+  .hero .caps,.plist.cards{grid-template-columns:minmax(0,1fr)}
+  .plist.cards{gap:12px}
+  .plist.cards .soon .thumb{display:none}
+  .hero .skills{padding:20px}
   .overview{padding-top:36px}
   .overview .wrap{grid-template-columns:minmax(0,1fr)}
-  .overview h2{padding-top:0;margin-bottom:14px}
   .overview .more{margin-top:40px;padding-top:0;margin-bottom:8px}
   .plist.minor{margin-top:0}
   .proj{padding:52px 0}
@@ -236,7 +256,7 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .hero{background:none;color:var(--ink);padding:40px 0 24px}
   .hero h1,.hero a{color:var(--accent)}
   .hero .foot{border-top-color:var(--rule)}
-  .hero h1,.hero .foot{animation:none}
+  .hero h1,.hero h1 ~ *{animation:none}
   .proj{padding:40px 0}
   .fig,.flow .box,.pair .box,figure,.mine,.quote,tr,.pts li{break-inside:avoid}
   h2,h3,.rail{break-after:avoid}
