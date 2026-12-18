@@ -26,6 +26,16 @@
 3. **RAG 흔적은 전부 지운다.** 구획, 교육과 경력 표의 언급, GitHub 링크까지. `docs/역량매트릭스.md`의 RAG 증거(① 대상 재설정, ③ 700문항 · 관련도 0.48 → 0.864)도 함께 지워야 한다. (뼈대 세션에서 적용. 첫 세션은 화면 대조를 위해 구획을 그대로 옮긴다)
 4. **새 브랜치 → 임시 주소.** 지금 사이트는 GitHub `sblim-ctrl/portfolio`의 main에 파일을 올리면 Vercel(`sblim/portfolio`)이 자동 배포한다. `nextjs` 브랜치로 푸시해 임시 주소에서 확인하고, main에 합치는 것은 따로 묻는다.
 
+## 첫 작업 세션 결과 (2026-12-18)
+
+- `nextjs` 브랜치에 Next.js 16.5.3으로 옮김. 임시 주소: https://portfolio-git-nextjs-sblim.vercel.app/ (Vercel에 로그인한 브라우저에서만 열림)
+- 1440px, 390px에서 예전 화면과 요소 763개의 위치와 크기, 본문 글자, 그림 20장이 일치함을 확인.
+- 구조: `app/layout.tsx`(머리말 정보, 글꼴), `app/page.tsx`(구획 조립), `components/`(구획 9개 + 그림 확대 창 `Zoom`), `public/img/`(그림 20장), `app/globals.css`(예전 CSS 그대로).
+- `vercel.json`의 `"framework": "nextjs"`가 있어야 빌드된다. Vercel 프로젝트 설정은 Other 그대로 두었다.
+- main과 `sblim-portfolio.vercel.app`은 예전 HTML 그대로다. **main에 합치는 것은 사용자에게 묻고 한다.**
+- 남긴 것: 루트의 `index.html`(대조용, main에 합칠 때 지울지 물을 것). 그림은 `<img>` 그대로(`next/image`로 바꾸지 않음).
+- 다음 세션: 가이드 뼈대 맞추기(첫 화면, 카드 3칸, 케이스 페이지 분리, RAG 전부 삭제, BudgetOps는 카드 아래, 소개와 연락 구획). 페이지를 나누면 `Top`의 `#eoditji` 같은 링크를 경로로 바꿔야 한다.
+
 ## 아직 정하지 않은 것
 
 5. 지난 세션부터 남은 것: 멘토 체크포인트(매트릭스 · 한 줄 소개) 결과, 색 개수(3개 + 옅은 단계 4개)와 공고 수(가이드 3~5개, 실제 9개)를 멘토가 인정하는지, 매트릭스 42번째 줄 Sign의 AI 활용 칸 `[확인 필요]`.
