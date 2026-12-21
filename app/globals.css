@@ -101,6 +101,7 @@ section[id]{scroll-margin-top:76px}
  .meta dt{color:var(--ink-2)}
  .meta dd{margin:0}
  .links{display:flex;gap:10px 12px;flex-wrap:wrap;margin-top:22px}
+ .cont > .links{margin-top:0}
  .btn{display:inline-flex;align-items:baseline;gap:6px;padding:7px 15px;border:1px solid var(--ink);border-radius:4px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9375rem;line-height:1.5;background:var(--paper)}
  @media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink);color:var(--paper)}}
  .btn small{font-weight:400;font-size:.8125rem}

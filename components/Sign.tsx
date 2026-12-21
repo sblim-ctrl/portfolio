@@ -31,7 +31,7 @@ export default function Sign() {
         <div className="step">
           <div className="rail">
             <span className="no">1</span>
-            <span className="lab">문제 정의</span>
+            <span className="lab">문제</span>
           </div>
           <div className="cont">
             <h3>합격 뒤의 개인정보 요구는 업무처럼 보여 가려내기 어려움</h3>
@@ -53,10 +53,14 @@ export default function Sign() {
         <div className="step">
           <div className="rail">
             <span className="no">2</span>
-            <span className="lab">범위 결정</span>
+            <span className="lab">내 역할 · 판단</span>
           </div>
           <div className="cont">
-            <h3>PC만 지원하고 미니게임은 데모 이후로 미룸</h3>
+            <h3>4인 팀의 PO로, 범위를 줄여 끝까지 되는 게임부터 만들자고 제안함</h3>
+            <ul className="pts">
+              <li>역할: 4인 팀(PO, 개발, 디자인, 마케팅)의 PO</li>
+            </ul>
+            <h4>PC만 지원하고 미니게임은 데모 이후로 미룸</h4>
             <ul className="pts">
               <li>제작 기간이 6일이라, 범위를 줄여 끝까지 되는 게임을 먼저 만들고 유저 피드백으로 개선하자고 팀에 제안</li>
             </ul>
@@ -93,10 +97,29 @@ export default function Sign() {
         <div className="step">
           <div className="rail">
             <span className="no">3</span>
-            <span className="lab">성공 기준</span>
+            <span className="lab">과정</span>
           </div>
           <div className="cont">
-            <h3>학습 효과 대신 몰입도를 재기로 하고, 지표와 목표를 미리 정함</h3>
+            <h3>조작 방식과 설문의 목적은 직접 정하고, 코드와 초안은 AI로 작성</h3>
+            <div className="pair">
+              <div className="box">
+                <span className="lab2">AI가 한 것</span>{" "}
+                <ul className="pts">
+                  <li>게임 코드: Claude Code(말로 시키면 코드를 써 주는 AI 도구)로 작성. 내가 맡은 화면은 게임 속 업무 메신저와 메일함</li>
+                  <li>3D 모델과 그림: 팀원이 Blender MCP(AI가 3D 제작 프로그램을 직접 다루게 하는 연결 도구)와 Claude Design(그림과 영상을 만드는 AI 도구)으로 제작</li>
+                  <li>유저 테스트: 설문 문항 초안, 응답 7건 집계, 고칠 순서 초안</li>
+                </ul>
+              </div>
+              <div className="box to">
+                <span className="lab2">내가 결정한 것</span>{" "}
+                <ul className="pts">
+                  <li>화면의 조작 방식: AI가 추측한 “읽고 완료만 누르기” 대신, 틀린 곳을 직접 찾아 고치는 방식으로 정함</li>
+                  <li>설문의 목적: 마감 전에 치명적인 막힘을 잡고 “끝까지 하고 싶다”를 확인하는 것으로 정하고, 기본 문항과 추가 문항으로 나눔</li>
+                  <li>문제 정의의 통계는 원문을 확인한 뒤에 넣게 함</li>
+                </ul>
+              </div>
+            </div>
+            <h4>학습 효과 대신 몰입도를 재기로 하고, 지표와 목표를 미리 정함</h4>
             <ul className="pts">
               <li>목표: 한번 잡으면 끝까지 하고 싶은 게임</li>
               <li>학습 효과가 아니라 몰입도를 측정: 수법 전체는 5일차의 신고까지 가야 겪기 때문에, 끝까지 가는지를 먼저 확인</li>
@@ -143,15 +166,7 @@ export default function Sign() {
             <ul className="pts">
               <li>목표값은 팀이 10% 단위로 잡은 기준선이고, 테스트 응답을 보기 전에 정함</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">4</span>
-            <span className="lab">게임 소개</span>
-          </div>
-          <div className="cont">
-            <h3>가짜 회사에서의 5일, 증거를 모아 신고하는 1인칭 웹 게임</h3>
+            <h4>가짜 회사에서의 5일, 증거를 모아 신고하는 1인칭 웹 게임</h4>
             <ul className="pts">
               <li>AI로 꾸민 가짜 회사에 입사해 증거를 모아 신고하는 1인칭 웹 추리 게임</li>
               <li>설치와 로그인 없이 PC 브라우저에서 실행</li>
@@ -263,13 +278,13 @@ export default function Sign() {
         </div>
         <div className="step">
           <div className="rail">
-            <span className="no">5</span>
-            <span className="lab">사용자 테스트</span>
+            <span className="no">4</span>
+            <span className="lab">결과</span>
           </div>
           <div className="cont">
             <h3>7명 중 4명 엔딩 도달, 이탈 원인은 조작과 오류</h3>
             <ul className="pts">
-              <li>설문을 직접 설계해 7명에게 플레이 테스트 진행</li>
+              <li>설문의 목적과 구조를 정하고 7명에게 플레이 테스트 진행</li>
             </ul>
             <div className="scroll">
               <table>
@@ -343,12 +358,7 @@ export default function Sign() {
               <li>이탈 원인: 업무 카드가 눌리지 않는 오류 1명, 트랙패드에서 시점이 돌지 않음 1명, 조작 불편과 어지러움 1명</li>
               <li>결론: 게임 내 스토리는 유저에게 공감을 얻음, 조작 불편과 오류가 이탈 원인</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail"><span className="no">6</span><span className="lab">우선순위</span></div>
-          <div className="cont">
-            <h3>이탈을 만든 문제부터 수정</h3>
+            <h4>이탈을 만든 문제부터 수정</h4>
             <ul className="pts">
               <li>테스트 응답을 이슈와 대조해 고칠 순서 정리</li>
               <li>기준: 이탈을 만든 문제 우선 해결, 막혔어도 엔딩까지 간 문제는 그 이후</li>
@@ -387,13 +397,25 @@ export default function Sign() {
           </div>
         </div>
         <div className="step">
-          <div className="rail"><span className="no">7</span><span className="lab">배운 점</span></div>
+          <div className="rail"><span className="no">5</span><span className="lab">배운 점</span></div>
           <div className="cont">
             <h3>행동을 재는 지표는 행동을 묻는 문항으로 계산</h3>
             <ul className="pts">
               <li>끝까지 했는지를 알고 싶었는데 지표는 멈춘 이유를 묻는 문항으로 계산하게 설계해, 엔딩을 본 4명 중 1명이 지표에서 빠짐</li>
               <li>이후에는 행동을 재는 지표는 행동을 묻는 문항으로 계산하고, 멈춘 이유는 그만둔 사람에게만 묻기로 함</li>
             </ul>
+          </div>
+        </div>
+        <div className="step">
+          <div className="rail"><span className="no">6</span><span className="lab">링크</span></div>
+          <div className="cont">
+            <div className="links">
+              <a className="btn" href="https://sign-please.vercel.app" rel="noopener">
+                게임 열기{" "}
+                <small>PC 전용</small>
+              </a>{" "}
+              <a className="btn" href="https://github.com/GYNHSB/no-such-company" rel="noopener">GitHub</a>
+            </div>
           </div>
         </div>
       </div>

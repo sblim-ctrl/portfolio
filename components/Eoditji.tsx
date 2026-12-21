@@ -31,7 +31,7 @@ export default function Eoditji() {
         <div className="step">
           <div className="rail">
             <span className="no">1</span>
-            <span className="lab">문제 발견</span>
+            <span className="lab">문제</span>
           </div>
           <div className="cont">
             <h3>둔 곳을 기억하지 못해 물건을 찾아 헤매는 일이 반복됨</h3>
@@ -39,15 +39,7 @@ export default function Eoditji() {
               <li>일상에서 이전에 둔 물건의 위치를 기억하지 못하는 상황을 반복해서 겪음</li>
               <li>당연히 있을 것이라 생각한 곳에 패딩과 겨울 이불이 없어, 1시간 동안 온 집안을 뒤져야 했음</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">2</span>
-            <span className="lab">수요 확인</span>
-          </div>
-          <div className="cont">
-            <h3>동일한 경험의 유무를 20명 설문으로 확인</h3>
+            <h4>동일한 경험의 유무를 20명 설문으로 확인</h4>
             <ul className="pts">
               <li>주제에 확신이 부족해, 동일한 경험에 대한 유무를 확인하려고 캠프 동료 20명 대상 설문 진행</li>
               <li>겪은 사람이 30% 미만이면 다른 주제를 고르기로 기준을 정함</li>
@@ -70,15 +62,7 @@ export default function Eoditji() {
               <li>찾는 방법은 17명 모두 “기억나는 곳부터 직접 뒤진다”고 응답</li>
               <li>기준을 크게 넘는 응답을 확인하고 주제 확정</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">3</span>
-            <span className="lab">가설 수정</span>
-          </div>
-          <div className="cont">
-            <h3>기록하다 그만두는 것이 아니라, 기록해 본 적이 없었음</h3>
+            <h4>기록하다 그만두는 것이 아니라, 기록해 본 적이 없었음</h4>
             <div className="flow">
               <div className="box">
                 <span className="lab2">가설</span>
@@ -99,11 +83,15 @@ export default function Eoditji() {
         </div>
         <div className="step">
           <div className="rail">
-            <span className="no">4</span>
-            <span className="lab">대상 선정</span>
+            <span className="no">2</span>
+            <span className="lab">내 역할 · 판단</span>
           </div>
           <div className="cont">
-            <h3>물어볼 사람이 없는 자취생을 첫 대상으로 선정</h3>
+            <h3>혼자 기획부터 배포까지 맡고, 첫 대상과 AI가 할 일의 범위를 정함</h3>
+            <ul className="pts">
+              <li>역할: 1인 프로젝트로 기획부터 배포까지 담당</li>
+            </ul>
+            <h4>물어볼 사람이 없는 자취생을 첫 대상으로 선정</h4>
             <div className="pair">
               <div className="box">
                 <span className="lab2">첫 대상: 자취생</span>{" "}
@@ -120,15 +108,7 @@ export default function Eoditji() {
                 </ul>
               </div>
             </div>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">5</span>
-            <span className="lab">해결 방향</span>
-          </div>
-          <div className="cont">
-            <h3>기록과 AI로 필요한 물건의 위치를 알려 주는 서비스</h3>
+            <h4>기록과 AI로 필요한 물건의 위치를 알려 주는 서비스</h4>
             <ul className="pts">
               <li>인간의 기억에는 한계가 있으므로, 기록과 AI를 활용해 필요한 물건의 위치를 알려 주는 서비스를 기획</li>
               <li>사진 한 장 촬영과 위치 입력만으로 기록이 끝나게 해 기록 부담을 줄임</li>
@@ -138,11 +118,29 @@ export default function Eoditji() {
         </div>
         <div className="step">
           <div className="rail">
-            <span className="no">6</span>
-            <span className="lab">성공 기준</span>
+            <span className="no">3</span>
+            <span className="lab">과정</span>
           </div>
           <div className="cont">
-            <h3>결과를 보기 전에 ‘성공’의 기준부터 정함</h3>
+            <h3>기준과 정답표는 직접 정하고, 코드는 AI로 작성</h3>
+            <div className="pair">
+              <div className="box">
+                <span className="lab2">AI가 한 것</span>{" "}
+                <ul className="pts">
+                  <li>코드 작성: Claude Code(말로 시키면 코드를 써 주는 AI 도구)로 작성</li>
+                  <li>서비스 안에서: 서랍 사진에서 물건 목록 초안 작성, 찾는 질문에 답변</li>
+                </ul>
+              </div>
+              <div className="box to">
+                <span className="lab2">내가 결정한 것</span>{" "}
+                <ul className="pts">
+                  <li>성공 기준 5개, 결과를 본 뒤에는 바꾸지 않기로 함</li>
+                  <li>평가에 쓸 질문 30건과 정답표 (보이는 물건 79개)</li>
+                  <li>AI는 초안까지만, 확정은 사용자가 함</li>
+                </ul>
+              </div>
+            </div>
+            <h4>결과를 보기 전에 ‘성공’의 기준부터 정함</h4>
             <ul className="pts">
               <li>이 서비스의 성립 조건 두 가지: 사진에서 물건을 알아보는 것, 저장된 이름과 다르게 물어도 찾아 주는 것</li>
               <li>개발 1일차에 아래 기준을 정하고, 결과를 본 뒤에는 바꾸지 않기로 함</li>
@@ -188,15 +186,7 @@ export default function Eoditji() {
             <ul className="pts">
               <li>기록에 없는 물건을 있다고 답하는 것을 ‘신뢰를 깨는 실패’로 정의하고, 한 건도 허용하지 않기로 함</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">7</span>
-            <span className="lab">평가 방법</span>
-          </div>
-          <div className="cont">
-            <h3>평가에 쓸 질문과 정답표를 직접 제작</h3>
+            <h4>평가에 쓸 질문과 정답표를 직접 제작</h4>
             <ul className="pts">
               <li>찾기 질문 30건: 질문마다 정답 칸을 적고, 네 가지 유형으로 나눔</li>
             </ul>
@@ -233,12 +223,7 @@ export default function Eoditji() {
               <li>비교의 출발점은 키워드 검색: 저장된 이름과 글자가 같아야만 찾는 가장 단순한 방식</li>
               <li>같은 질문 30건을 검색 방식마다 5번씩 반복해, 답이 흔들리는지도 확인</li>
             </ul>
-          </div>
-        </div>
-        <div className="step">
-          <div className="rail"><span className="no">8</span><span className="lab">만든 것</span></div>
-          <div className="cont">
-            <h3>물건을 사진으로 찍고, 확인하고, 찾는 웹앱을 7일 만에 배포</h3>
+            <h4>물건을 사진으로 찍고, 확인하고, 찾는 웹앱을 7일 만에 배포</h4>
             <ul className="pts">
               <li>7일 동안 기획부터 배포까지 완료</li>
               <li>대화 상대는 두 가지: 평소 물건 위치를 어머니에게 묻던 경험에서 나온 ‘엄마’, 아이언맨의 자비스에서 영감을 받은 AI 비서 ‘EODI’. 말투와 화면 디자인이 서로 다름</li>
@@ -271,8 +256,8 @@ export default function Eoditji() {
         </div>
         <div className="step">
           <div className="rail">
-            <span className="no">9</span>
-            <span className="lab">결과와 개선</span>
+            <span className="no">4</span>
+            <span className="lab">결과</span>
           </div>
           <div className="cont">
             <h3>정답률 66.7% → 100%, 기록 전체를 넣는 방식보다 비용 75.9% 절감</h3>
@@ -369,7 +354,7 @@ export default function Eoditji() {
         </div>
         <div className="step">
           <div className="rail">
-            <span className="no">10</span>
+            <span className="no">5</span>
             <span className="lab">배운 점</span>
           </div>
           <div className="cont">
@@ -378,6 +363,21 @@ export default function Eoditji() {
               <li>사람들이 실제로 사진을 찍어 줄지는 확인하지 못함</li>
               <li>프로젝트 초반에 주제를 고민하는 데 쓴 시간이 길었음. 다시 한다면 프로토타입부터 만들어 확인할 것</li>
             </ul>
+          </div>
+        </div>
+        <div className="step">
+          <div className="rail">
+            <span className="no">6</span>
+            <span className="lab">링크</span>
+          </div>
+          <div className="cont">
+            <div className="links">
+              <a className="btn" href="https://eoditji.vercel.app" rel="noopener">
+                서비스 열기{" "}
+                <small>로그인 필요, 휴대폰 권장</small>
+              </a>{" "}
+              <a className="btn" href="https://github.com/sblim-ctrl/eoditji" rel="noopener">GitHub</a>
+            </div>
           </div>
         </div>
       </div>
