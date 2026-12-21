@@ -11,7 +11,7 @@ export default function About() {
         </div>
         <div className="cont">
           <p>
-            뺄 것을 먼저 정하고, 정해진 기간 안에 출시까지 해내는 PO입니다. <Link href="/eoditji">어디있지?</Link>는 혼자 7일 만에 기획부터 출시까지 했고,{" "}
+            기준을 먼저 정하고, 정해진 기간 안에 출시까지 해내는 PO입니다. <Link href="/eoditji">어디있지?</Link>는 개발 1일차에 성공 기준 5개를 정하고 혼자 7일 만에 출시까지 했고,{" "}
             <Link href="/sign">Sign</Link>은 6일 안에 끝내려고 기능 3가지를 뺐습니다.
           </p>
           <p>

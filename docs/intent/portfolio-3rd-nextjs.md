@@ -32,7 +32,7 @@
 - 1440px, 390px에서 예전 화면과 요소 763개의 위치와 크기, 본문 글자, 그림 20장이 일치함을 확인.
 - 구조: `app/layout.tsx`(머리말 정보, 글꼴), `app/page.tsx`(구획 조립), `components/`(구획 9개 + 그림 확대 창 `Zoom`), `public/img/`(그림 20장), `app/globals.css`(예전 CSS 그대로).
 - `vercel.json`의 `"framework": "nextjs"`가 있어야 빌드된다. Vercel 프로젝트 설정은 Other 그대로 두었다.
-- main과 `sblim-portfolio.vercel.app`은 예전 HTML 그대로다. **main에 합치는 것은 사용자에게 묻고 한다.**
+- 2026-12-21에 사용자 요청으로 `nextjs`를 main에 빨리 감기(fast-forward)로 합침(`c5527c3`). `sblim-portfolio.vercel.app`도 Next.js 사이트가 됨. **main에 합치는 것은 앞으로도 사용자에게 묻고 한다.**
 - 남긴 것: 루트의 `index.html`(대조용, main에 합칠 때 지울지 물을 것). 그림은 `<img>` 그대로(`next/image`로 바꾸지 않음).
 - 다음 세션: 가이드 뼈대 맞추기(첫 화면, 카드 3칸, 케이스 페이지 분리, RAG 전부 삭제, BudgetOps는 카드 아래, 소개와 연락 구획). 페이지를 나누면 `Top`의 `#eoditji` 같은 링크를 경로로 바꿔야 한다.
 
@@ -71,7 +71,7 @@
 
 | # | 제출물 | 상태 | 남은 일 |
 |---|---|---|---|
-| 1 | 포트폴리오 사이트 주소 | 제출 주소(`sblim-portfolio.vercel.app`)는 예전 HTML. `nextjs` 임시 주소는 Vercel 로그인이 필요해 멘토가 못 엶 | main에 합치기 (사용자에게 묻고) |
+| 1 | 포트폴리오 사이트 주소 | 12/21에 main에 합쳐 제출 주소(`sblim-portfolio.vercel.app`)에 새 사이트가 열림. 로그인 없이 네 페이지 응답 200 확인 | 이후 변경도 main에 합쳐야 제출 주소에 반영됨 |
 | 2 | GitHub 주소 (레포 주소, **공개**) + README | 레포가 비공개. README 초안은 12/21에 만듦 | 공개 전환 (사용자가 정함) |
 | 3 | 케이스 2개 (6단계) | 어디있지?와 Sign 모두 12/21에 6단계로 묶고 AI / 내 결정 칸을 넣음(커밋 전) | 새로 쓴 문장을 사용자가 확인 |
 | 4 | `brand.md`, `DESIGN.md` | 있음 | 드라이브에 올리기 |

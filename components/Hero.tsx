@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="hero">
       <div className="wrap">
         <h1>임성범</h1>
-        <p className="lede">뺄 것을 먼저 정하고 끝까지 출시하는 PO</p>
+        <p className="lede">기준을 먼저 정하고 끝까지 출시하는 PO</p>
         <div className="foot">
           <p className="role">Product Owner 포트폴리오</p>
           <ul className="contact">
@@ -26,7 +26,7 @@ export default function Hero() {
               <Link href="/sign">Sign</Link>
             </li>
             <li>
-              <b>기준을 먼저 정하고 숫자로 확인</b>
+              <b>지표로 검증</b>
               <span>성공 기준 5개, 정답률 66.7% → 100%</span>
               <Link href="/eoditji">어디있지?</Link>
             </li>
