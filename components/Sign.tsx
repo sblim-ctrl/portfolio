@@ -406,18 +406,6 @@ export default function Sign() {
             </ul>
           </div>
         </div>
-        <div className="step">
-          <div className="rail"><span className="no">6</span><span className="lab">링크</span></div>
-          <div className="cont">
-            <div className="links">
-              <a className="btn" href="https://sign-please.vercel.app" rel="noopener">
-                게임 열기{" "}
-                <small>PC 전용</small>
-              </a>{" "}
-              <a className="btn" href="https://github.com/GYNHSB/no-such-company" rel="noopener">GitHub</a>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

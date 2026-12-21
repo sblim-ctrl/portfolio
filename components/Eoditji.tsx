@@ -365,21 +365,6 @@ export default function Eoditji() {
             </ul>
           </div>
         </div>
-        <div className="step">
-          <div className="rail">
-            <span className="no">6</span>
-            <span className="lab">링크</span>
-          </div>
-          <div className="cont">
-            <div className="links">
-              <a className="btn" href="https://eoditji.vercel.app" rel="noopener">
-                서비스 열기{" "}
-                <small>로그인 필요, 휴대폰 권장</small>
-              </a>{" "}
-              <a className="btn" href="https://github.com/sblim-ctrl/eoditji" rel="noopener">GitHub</a>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );
