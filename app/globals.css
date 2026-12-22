@@ -8,6 +8,7 @@
   --wash:#efeff2;
   --accent:#bc4956;
   --accent-wash:#fcefe6;
+  --accent-sign:#3c89d2;
   --font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
   --pad:max(40px,calc(50vw - 600px));
   --display:Paperlogy,"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;
@@ -37,8 +38,8 @@ img{max-width:100%}
 
 /* 상단 이동 줄 */
  .top{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
- .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;min-height:54px;padding-top:8px;padding-bottom:8px}
- .top .me{font-weight:800;color:var(--ink);text-decoration:none}
+ .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;min-height:56px;padding-top:8px;padding-bottom:8px}
+ .top .me{font-weight:600;color:var(--ink);text-decoration:none}
  .top nav{display:flex;gap:4px 20px;flex-wrap:wrap}
  .top nav a{color:var(--ink-2);text-decoration:none;font-size:.9375rem;font-weight:500}
  @media (hover:hover) and (pointer:fine){.top nav a:hover{color:var(--ink)}}
@@ -49,7 +50,7 @@ section[id]{scroll-margin-top:76px}
  .opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:0 48px;align-items:center;padding:48px var(--pad) 0}
  .hero h1{font-family:var(--display);font-weight:600;font-size:clamp(2.25rem,4.2vw,3.75rem);line-height:1.2;letter-spacing:-.02em}
  .hero h1 span{display:block}
- .hero p{margin-top:20px;color:var(--ink-2)}
+ .hero p{margin-top:20px;font-weight:500}
  .hero ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:8px;color:var(--ink-2)}
 /* 성공 기준표: 인쇄된 글씨는 먼저 정한 기준, 손글씨는 나중에 적은 결과. 그림자는 이 종이 한 곳만 쓴다. */
  .sheet{background:var(--paper);border-radius:4px;padding:24px 32px 16px;transform:rotate(1.5deg);box-shadow:0 1px 2px rgba(12,13,18,.06),0 12px 32px rgba(12,13,18,.08)}
@@ -65,17 +66,17 @@ section[id]{scroll-margin-top:76px}
 
  .works{grid-column:1 / -1;margin-top:56px}
  .works ol{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
- .work>a{display:block;height:100%;border-radius:12px;overflow:hidden;text-decoration:none}
+ .work>a{display:flex;flex-direction:column;height:100%;border-radius:12px;overflow:hidden;text-decoration:none}
  .work .t{padding:24px 28px 20px}
  .work h2,.soon h2{font-size:1.125rem;font-weight:600}
- .work strong{display:block;margin:4px 0;font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3;letter-spacing:-.01em}
+ .work h2{font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3}
+ .work :is(h2,strong){color:var(--accent)}
+ .work strong{display:block;margin:4px 0;font-family:var(--display);font-weight:600;font-size:1.125rem;line-height:1.5;letter-spacing:-.01em}
  .work p{font-size:1rem;text-wrap:balance}
- .work img{display:block;height:340px;object-fit:cover}
+ .work img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;flex-grow:1}
  @media (hover:hover) and (pointer:fine){.work>a:hover h2{text-decoration:underline;text-underline-offset:.2em}}
  .eoditji>a{background:var(--accent-wash)}
- .eoditji img{width:86%;margin:0 auto;border-radius:8px 8px 0 0;object-position:top}
- .sign>a{background:var(--ink);color:var(--paper)}
- .sign img{width:100%}
+ .sign>a{--accent:var(--accent-sign);background:var(--ink);color:var(--paper)}
  .soon{grid-column:1 / -1;display:flex;align-items:baseline;gap:4px 16px;padding:16px 28px;border:1px dashed var(--ink-2);border-radius:12px}
  .soon p,.other{color:var(--ink-2);font-size:1rem}
  .other{max-width:none;margin-top:24px}
@@ -85,23 +86,45 @@ section[id]{scroll-margin-top:76px}
  .part{padding-top:72px}
  .part .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px 48px}
  .part h2{font-size:1.5rem;font-weight:600;line-height:1.3}
- .skills ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px}
- .skills li{font-size:1rem;line-height:1.6;color:var(--ink-2)}
- .skills b{display:block;font-size:1.125rem;font-weight:600;color:var(--ink)}
- .skills span{display:block}
- .skills a{font-size:.9375rem}
- .about .cont>p:first-child{font-size:clamp(1.25rem,1.8vw,1.5rem);font-weight:500;line-height:1.6}
- .about .pair{margin-top:16px;gap:32px 48px}
- .about .pair .box{border-top:0;padding-top:0}
- .about .pair .lab2{font-size:1.125rem;font-weight:600;color:var(--ink)}
+ /* 대표 역량: 같은 뼈대의 카드 세 장. 바탕색은 근거가 나온 제품을 따른다 (Sign은 .night) */
+ .skills .wrap,.about .wrap{grid-template-columns:minmax(0,1fr);gap:24px 48px}
+ .skills ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+/* 카드의 다섯 줄(이름, 근거, 버린 것, 남긴 것, 링크)을 옆 카드와 같은 높이에 맞춘다 */
+ .skills li{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;padding:28px;border-radius:12px;background:var(--paper);font-size:1rem;line-height:1.6}
+ .skills li.warm{background:var(--accent-wash)}
+ .skills h3,.ai dt{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,2.7vw,1.75rem);line-height:1.38;color:var(--accent)}
+ .skills p{margin-top:8px}
+ .skills dl{display:contents}
+ .skills dl div{margin-top:16px}
+ .skills dl div:first-child{margin-top:24px}
+ .skills dt{font-size:.9375rem;font-weight:600;color:var(--ink-2)}
+ .skills dd{margin:4px 0 0;color:var(--ink-2);text-wrap:balance}
+ .skills dl div:last-child dd{font-size:1.125rem;font-weight:600;color:var(--ink)}
+/* 줄 그은 글자도 읽혀야 해서 선은 1px */
+ .skills s{text-decoration-color:var(--accent);text-decoration-thickness:1px}
+ .skills li>a{margin-top:24px;justify-self:start;font-size:.9375rem;color:var(--ink-2)}
+/* 소개: 왼쪽에 글과 도구, 오른쪽에 AI를 쓰는 방법을 적은 흰 종이 */
+ .about .wrap{grid-template:"h h" auto "intro ai" auto "tools ai" 1fr / minmax(0,5fr) minmax(0,6fr)}
+ .about h2{grid-area:h}
+ .about h3{font-size:1.125rem;font-weight:600}
+ .intro{grid-area:intro;display:flex;flex-direction:column;gap:16px}
+ .intro p:first-child{font-size:clamp(1.25rem,1.8vw,1.5rem);font-weight:500;line-height:1.6}
+ .ai{grid-area:ai;align-self:start;padding:32px;border-radius:12px;background:var(--paper)}
+ .ai dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:baseline;margin-top:16px}
+ .ai dt{white-space:nowrap}
+ .ai dd,.tools dd{margin:0;font-size:1rem;line-height:1.7}
+ .tools{grid-area:tools}
+ .tools dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:baseline;margin-top:8px}
+ .tools dt{font-size:1rem;font-weight:600}
+ .career :is(thead th,tbody th){font-weight:600}
  .contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:baseline}
  .contact dt{color:var(--ink-2)}
- .contact dd{margin:0;font-size:clamp(1.25rem,1.8vw,1.5rem);font-weight:500}
+ .contact dd{margin:0;font-size:1.125rem;font-weight:500}
 
 /* 프로젝트 구획 */
  .proj{padding-bottom:72px}
 /* Sign: 페이지 전체가 어두운 책상. 색 이름의 뜻만 뒤집어서 아래 규칙을 그대로 쓴다 */
- .night{--paper:#0c0d12;--ink:#ffffff;--ink-2:#dcdde2;--rule:#5b5e68;--wash:#5b5e68;--accent:#3c89d2;--accent-wash:#ffffff;background:var(--paper);color:var(--ink)}
+ .night{--paper:#0c0d12;--ink:#ffffff;--ink-2:#dcdde2;--rule:#5b5e68;--wash:#5b5e68;--accent:var(--accent-sign);--accent-wash:#ffffff;background:var(--paper);color:var(--ink)}
 /* 케이스 첫 화면: 제품 색 바탕에 성과 문장과 제품 화면을 나란히. 역할, 기간, 버튼은 그 아래 흰 바탕 */
  .cover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0 48px;align-items:center;padding:0 var(--pad)}
  .cover.solo{grid-template-columns:minmax(0,1fr)}
@@ -272,6 +295,8 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .opening{grid-template-columns:minmax(0,1fr);padding-top:40px}
   .works{margin-top:40px}
   .sheet{max-width:540px;margin-top:32px}
+  .skills ul{grid-template-columns:minmax(0,1fr)}
+  .about .wrap{grid-template:"h" "intro" "ai" "tools" / minmax(0,1fr)}
 }
 @media (max-width:900px){
   :root{--pad:20px}
@@ -280,9 +305,12 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
 }
 @media (max-width:820px){
   .hero ul{display:none}
-  .works ol,.part .wrap,.skills ul{grid-template-columns:minmax(0,1fr)}
+  .works ol,.part .wrap{grid-template-columns:minmax(0,1fr)}
+  .skills li{padding:24px 20px}
+  .ai{padding:24px 20px}
+  .ai dl,.tools dl{grid-template-columns:minmax(0,1fr);gap:4px}
+  .ai dd + dt,.tools dd + dt{margin-top:16px}
   .work .t{padding:20px}
-  .work img{height:260px}
   .soon{padding:16px 20px}
   .part{padding-top:56px}
   .sheet{padding:20px 20px 12px;transform:rotate(1deg)}

@@ -73,24 +73,24 @@ export default function Sign() {
               <table>
                 <thead>
                   <tr>
-                    <th scope="col">뺀 것</th>
+                    <th scope="col">제외한 것</th>
                     <th scope="col">이유</th>
                     <th scope="col">그 뒤</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <th data-label="뺀 것" scope="row">모바일</th>
+                    <th data-label="제외한 것" scope="row">모바일</th>
                     <td data-label="이유">PC 조작을 먼저 완성</td>
                     <td data-label="그 뒤">미지원</td>
                   </tr>
                   <tr>
-                    <th data-label="뺀 것" scope="row">미니게임</th>
+                    <th data-label="제외한 것" scope="row">미니게임</th>
                     <td data-label="이유">빠른 배포와 유저 피드백이 우선</td>
                     <td data-label="그 뒤">테스트 뒤 게임 속 휴대폰에 미니게임 추가</td>
                   </tr>
                   <tr>
-                    <th data-label="뺀 것" scope="row">학습 효과 측정</th>
+                    <th data-label="제외한 것" scope="row">학습 효과 측정</th>
                     <td data-label="이유">게임의 몰입도를 먼저 확인</td>
                     <td data-label="그 뒤">미측정</td>
                   </tr>

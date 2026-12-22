@@ -12,10 +12,10 @@ export default function Overview() {
               <p>사진 한 장으로 물건 위치를 기억하는 웹앱. 1인 프로젝트</p>
             </div>
             <img
-              src="/img/eoditji-06.jpg"
-              width="900"
-              height="834"
-              alt="어디있지? 앱 화면. 어깨 안마기를 묻자 흰색 마사지기가 셋째 서랍에 있다고 답하고, 서랍 사진 위에 빨간 박스로 위치를 표시한다."
+              src="/img/eoditji-01.png"
+              width="1200"
+              height="630"
+              alt="어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다."
             />
           </Link>
         </li>
