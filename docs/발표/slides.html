@@ -102,6 +102,17 @@ tbody tr:last-child>*{border-bottom:0}
 .next .lab{margin-top:12px}
 .weeks td:first-child{width:72px;color:var(--ink-2)}
 .weeks td{padding:4px 12px 4px 0;border:0}
+
+/* 2, 6. 상자를 아래 여백까지 늘려 빈 띠를 없앰 */
+.fill{display:flex;flex-direction:column}
+.fill .flow{flex:1;margin-bottom:24px}
+
+/* 화면에서는 한 장씩 창 크기에 맞춰 키움. 인쇄(PDF)는 960×540 그대로 */
+@media screen{
+  html,body{height:100%;overflow:hidden;background:var(--ink)}
+  .slide{position:fixed;left:50%;top:50%;background:var(--paper);transform:translate(-50%,-50%) scale(var(--k,1))}
+  .slide:not(.on){display:none}
+}
 </style>
 </head>
 <body>
@@ -110,7 +121,7 @@ tbody tr:last-child>*{border-bottom:0}
   <img src="first-screen.png" alt="사이트 첫 화면의 위쪽. 한 줄 소개 '기준을 먼저 정하고 끝까지 출시하는 PO', 이름과 직군, 대표 역량 3개, 어디있지? 성공 기준표">
 </section>
 
-<section class="slide">
+<section class="slide fill">
   <p class="proj">어디있지? <span>· 문제</span></p>
   <p class="head">기록하다 그만두는 것이 아니라, 기록해 본 적이 없었음</p>
   <p class="fig"><span class="val">85%</span><span class="say">20명 중 17명이 최근 3개월 안에 물건을 찾아 헤맴</span></p>
@@ -219,7 +230,7 @@ tbody tr:last-child>*{border-bottom:0}
   <span class="n">5 / 7</span>
 </section>
 
-<section class="slide">
+<section class="slide fill">
   <h1>사이트를 만든 방법</h1>
   <span class="lab">DESIGN.md 규칙</span>
   <ul class="say rules">
@@ -254,22 +265,42 @@ tbody tr:last-child>*{border-bottom:0}
       <p class="soon"><b>최종 프로젝트</b><span class="sub">준비 중</span></p>
     </div>
     <div>
-      <p class="name"><span class="head win">시작이 반</span><span class="sub">초안. 주제는 아직 확정하지 않음</span></p>
-      <p class="say">갖고 있는 책과 강의 가운데 지금 할 한 가지를 <br>공고를 근거로 정해 주고, <br>실행한 것을 이력서 문장으로 잇는 서비스</p>
+      <p class="name"><span class="head win">시작이 반</span><span class="sub">기획 단계</span></p>
+      <p class="say" style="font-size:18px">이루고 싶은 목표를 한 줄로 적으면 액션 플랜을 만들어주고 <br>오늘의 투두 리스트를 제공한 뒤, <br>투두 리스트를 시작할 수 있도록 잘게 쪼갠 트리거 액션을 제시해 <br>실행력을 높이는 서비스</p>
       <span class="lab">성공 지표</span>
-      <p>실행률. 추천을 받은 사람 중 그 한 가지를 실제로 시작한 사람의 비율. 목표값과 기한은 결과를 보기 전에 정함</p>
+      <p>실행률. 오늘의 투두 리스트를 받은 사람 중 트리거 액션을 실제로 시작한 사람의 비율. 목표값과 기한은 결과를 보기 전에 정함</p>
       <span class="lab">3주 일정 · 2026-12-28 ~ 2027-01-14</span>
       <table class="weeks">
         <tbody>
-          <tr><td>1주차</td><td>첫 판을 PO 준비생 6명에게 냄</td></tr>
+          <tr><td>1주차</td><td>첫 판을 캠프 동료에게 냄</td></tr>
           <tr><td>2주차</td><td>사용 기록을 보고 한 가지를 고침</td></tr>
-          <tr><td>3주차</td><td>다른 직군에 열고 다시 잼</td></tr>
+          <tr><td>3주차</td><td>고친 판으로 다시 잼</td></tr>
         </tbody>
       </table>
     </div>
   </div>
   <span class="n">7 / 7</span>
 </section>
+
+<script>
+// 화면 발표용: 방향키로 넘김. 주소 끝의 #3은 3번 슬라이드
+const slides=[...document.querySelectorAll('.slide')];
+let cur=0;
+const show=n=>{
+  cur=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((s,k)=>s.classList.toggle('on',k===cur));
+  history.replaceState(null,'','#'+(cur+1));
+};
+const fit=()=>document.documentElement.style.setProperty('--k',Math.min(innerWidth/960,innerHeight/540));
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{
+  if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key))show(cur+1);
+  else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key))show(cur-1);
+  else if(e.key==='Home')show(0);
+  else if(e.key==='End')show(slides.length-1);
+});
+fit();show((+location.hash.slice(1)||1)-1);
+</script>
 
 </body>
 </html>
