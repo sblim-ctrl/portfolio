@@ -1,21 +1,25 @@
 export default function BudgetOps() {
   return (
     <section className="proj" id="budgetops">
+      <div className="cover solo">
+        <div className="lead">
+          <p className="kind">그 외 프로젝트</p>
+          <h2>BudgetOps</h2>
+          <p className="what">모임 지출 자동 심사 AI</p>
+          <p className="win">평가 사례 97건에서 오승인 0건</p>
+          <p className="miss">프로젝트 종료 뒤 799건 재측정에서는 오승인 1건 (목표 0건 미달)</p>
+        </div>
+      </div>
       <div className="wrap">
-        <div className="phead solo">
-          <div>
-            <p className="kind">그 외 프로젝트</p>
-            <h2>BudgetOps</h2>
-            <p className="what">모임 지출 자동 심사 AI</p>
-            <dl className="meta">
-              <dt>역할</dt>
-              <dd>5인 팀의 팀장 겸 PO</dd>
-              <dt>기간</dt>
-              <dd>2026.07.02 – 08.14</dd>
-            </dl>
-            <div className="links">
-              <a className="btn" href="https://github.com/sblim-ctrl/llm-server" rel="noopener">GitHub</a>
-            </div>
+        <div className="facts">
+          <dl className="meta">
+            <dt>역할</dt>
+            <dd>5인 팀의 팀장 겸 PO</dd>
+            <dt>기간</dt>
+            <dd>2026.07.02 – 08.14</dd>
+          </dl>
+          <div className="links">
+            <a className="btn" href="https://github.com/sblim-ctrl/llm-server" rel="noopener">GitHub</a>
           </div>
         </div>
         <div className="step plain">

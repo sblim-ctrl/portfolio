@@ -1,32 +1,37 @@
+import Meter from "./Meter";
+
 export default function Sign() {
   return (
-    <section className="proj" id="sign">
+    <section className="proj night" id="sign">
+      <div className="cover dark">
+        <div className="lead">
+          <p className="kind">대표 프로젝트</p>
+          <h2>Sign: 사인해 주세요</h2>
+          <p className="what">채용 사기를 직접 겪어 보는 3D 추리 게임</p>
+          <p className="win">6일 만에 만들어 배포</p>
+          <p className="miss">7명 플레이 테스트에서 지표 4개 모두 목표 미달</p>
+        </div>
+        <figure className="shot">
+          <img src="/img/sign-01.jpg" width="1920" height="1080" alt="Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." tabIndex={0} role="button" aria-label="크게 보기: Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." />
+        </figure>
+      </div>
       <div className="wrap">
-        <div className="phead">
-          <div>
-            <p className="kind">대표 프로젝트</p>
-            <h2>Sign: 사인해 주세요</h2>
-            <p className="what">채용 사기를 직접 겪어 보는 3D 추리 게임</p>
-            <dl className="meta">
-              <dt>역할</dt>
-              <dd>4인 팀(PO, 개발, 디자인, 마케팅)의 PO</dd>
-              <dt>기간</dt>
-              <dd>2026.11.25 – 12.01</dd>
-              <dt>내용</dt>
-              <dd>채용을 가장해 개인정보를 받아 가는 사기를 1인칭으로 체험</dd>
-            </dl>
-            <div className="links">
-              <a className="btn" href="https://sign-please.vercel.app" rel="noopener">
-                게임 열기{" "}
-                <small>PC 전용</small>
-              </a>{" "}
-              <a className="btn" href="https://github.com/GYNHSB/no-such-company" rel="noopener">GitHub</a>
-            </div>
+        <div className="facts">
+          <dl className="meta">
+            <dt>역할</dt>
+            <dd>4인 팀(PO, 개발, 디자인, 마케팅)의 PO</dd>
+            <dt>기간</dt>
+            <dd>2026.11.25 – 12.01</dd>
+            <dt>내용</dt>
+            <dd>채용을 가장해 개인정보를 받아 가는 사기를 1인칭으로 체험</dd>
+          </dl>
+          <div className="links">
+            <a className="btn" href="https://sign-please.vercel.app" rel="noopener">
+              게임 열기{" "}
+              <small>PC 전용</small>
+            </a>{" "}
+            <a className="btn" href="https://github.com/GYNHSB/no-such-company" rel="noopener">GitHub</a>
           </div>
-          <figure className="shot">
-            <img loading="lazy" src="/img/sign-01.jpg" width="1920" height="1080" alt="Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." tabIndex={0} role="button" aria-label="크게 보기: Sign 사인해 주세요 타이틀 그림. 어두운 방에서 서류에 서명하는 손." />{" "}
-            <figcaption>게임 타이틀 그림</figcaption>
-          </figure>
         </div>
         <div className="step">
           <div className="rail">
@@ -332,14 +337,17 @@ export default function Sign() {
             <div className="figs">
               <div className="fig">
                 <div className="val">4명</div>
+                <Meter v={(4 / 7) * 100} />
                 <div className="cap">엔딩 도달 (7명 중)</div>
               </div>
               <div className="fig">
                 <div className="val">3명</div>
+                <Meter v={(3 / 7) * 100} />
                 <div className="cap">중도 이탈 (오류 2명, 조작 불편 1명)</div>
               </div>
               <div className="fig">
                 <div className="val">0명</div>
+                <Meter v={(0 / 7) * 100} />
                 <div className="cap">스토리 때문에 이탈</div>
               </div>
             </div>

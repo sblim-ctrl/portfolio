@@ -1,32 +1,38 @@
+import Meter from "./Meter";
+import Sheet from "./Sheet";
+
 export default function Eoditji() {
   return (
     <section className="proj" id="eoditji">
+      <div className="cover warm">
+        <div className="lead">
+          <p className="kind">대표 프로젝트</p>
+          <h2>어디있지?</h2>
+          <p className="what">사진 한 장으로 물건 위치를 기억하는 웹앱</p>
+          <p className="win">정답률 66.7% → 100%</p>
+          <p className="miss">사진 인식률은 77.2%로 기준(80% 이상) 미달</p>
+        </div>
+        <figure className="shot">
+          <img src="/img/eoditji-01.png" width="1200" height="630" alt="어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." />
+        </figure>
+      </div>
       <div className="wrap">
-        <div className="phead">
-          <div>
-            <p className="kind">대표 프로젝트</p>
-            <h2>어디있지?</h2>
-            <p className="what">사진 한 장으로 물건 위치를 기억하는 웹앱</p>
-            <dl className="meta">
-              <dt>역할</dt>
-              <dd>1인 프로젝트 (기획부터 배포까지, 코드는 Claude Code로 작성)</dd>
-              <dt>기간</dt>
-              <dd>2026.10.28 – 11.03</dd>
-              <dt>대상</dt>
-              <dd>물어볼 사람이 없는 자취생</dd>
-            </dl>
-            <div className="links">
-              <a className="btn" href="https://eoditji.vercel.app" rel="noopener">
-                서비스 열기{" "}
-                <small>로그인 필요, 휴대폰 권장</small>
-              </a>{" "}
-              <a className="btn" href="https://github.com/sblim-ctrl/eoditji" rel="noopener">GitHub</a>
-            </div>
+        <div className="facts">
+          <dl className="meta">
+            <dt>역할</dt>
+            <dd>1인 프로젝트 (기획부터 배포까지, 코드는 Claude Code로 작성)</dd>
+            <dt>기간</dt>
+            <dd>2026.10.28 – 11.03</dd>
+            <dt>대상</dt>
+            <dd>물어볼 사람이 없는 자취생</dd>
+          </dl>
+          <div className="links">
+            <a className="btn" href="https://eoditji.vercel.app" rel="noopener">
+              서비스 열기{" "}
+              <small>로그인 필요, 휴대폰 권장</small>
+            </a>{" "}
+            <a className="btn" href="https://github.com/sblim-ctrl/eoditji" rel="noopener">GitHub</a>
           </div>
-          <figure className="shot">
-            <img loading="lazy" src="/img/eoditji-01.png" width="1200" height="630" alt="어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." tabIndex={0} role="button" aria-label="크게 보기: 어디있지? 소개 그림. 여권 어디 뒀지라고 묻자 책상 둘째 서랍 사진에서 여권 위치를 박스로 보여 준다." />{" "}
-            <figcaption>여권을 물으면 서랍 사진에서 위치를 박스로 표시</figcaption>
-          </figure>
         </div>
         <div className="step">
           <div className="rail">
@@ -47,14 +53,17 @@ export default function Eoditji() {
             <div className="figs">
               <div className="fig">
                 <div className="val">85%</div>
+                <Meter v={85} />
                 <div className="cap">20명 중 17명이 최근 3개월 안에 물건을 찾아 헤맴</div>
               </div>
               <div className="fig">
                 <div className="val">53%</div>
+                <Meter v={53} />
                 <div className="cap">그 17명 중 9명은 찾는 데 15분 이상 소요 (끝내 못 찾은 3명 포함 시 71%)</div>
               </div>
               <div className="fig">
                 <div className="val">45%</div>
+                <Meter v={45} />
                 <div className="cap">20명 중 9명은 못 찾아서 같은 물건을 다시 구매</div>
               </div>
             </div>
@@ -260,7 +269,7 @@ export default function Eoditji() {
             <span className="lab">결과</span>
           </div>
           <div className="cont">
-            <h3>정답률 66.7% → 100%, 기록 전체를 넣는 방식보다 비용 75.9% 절감</h3>
+            <h3 className="win">정답률 66.7% → 100%, 기록 전체를 넣는 방식보다 비용 75.9% 절감</h3>
             <ul className="pts">
               <li>같은 질문 30건으로 검색 방식을 차례로 바꿔 가며 측정</li>
             </ul>
@@ -276,23 +285,23 @@ export default function Eoditji() {
                 <tbody>
                   <tr>
                     <th data-label="검색 방식" scope="row">① 키워드 검색</th>
-                    <td data-label="정답 칸을 맞힌 비율" className="num">66.7% (20/30)</td>
-                    <td data-label="검색 1회 비용" className="num">$0</td>
+                    <td data-label="정답 칸을 맞힌 비율" className="num">66.7% (20/30)<Meter v={66.7} /></td>
+                    <td data-label="검색 1회 비용" className="num">$0<Meter v={0} /></td>
                   </tr>
                   <tr>
                     <th data-label="검색 방식" scope="row">② 기록 전체를 AI에 넣어 묻기</th>
-                    <td data-label="정답 칸을 맞힌 비율" className="num">100%</td>
-                    <td data-label="검색 1회 비용" className="num">$0.00061</td>
+                    <td data-label="정답 칸을 맞힌 비율" className="num">100%<Meter v={100} /></td>
+                    <td data-label="검색 1회 비용" className="num">$0.00061<Meter v={100} /></td>
                   </tr>
                   <tr>
                     <th data-label="검색 방식" scope="row">③ 관련 있는 기록만 골라 AI에 묻기</th>
-                    <td data-label="정답 칸을 맞힌 비율" className="num">96.7%</td>
-                    <td data-label="검색 1회 비용" className="num">$0.000143</td>
+                    <td data-label="정답 칸을 맞힌 비율" className="num">96.7%<Meter v={96.7} /></td>
+                    <td data-label="검색 1회 비용" className="num">$0.000143<Meter v={23.4} /></td>
                   </tr>
                   <tr>
                     <th data-label="검색 방식" scope="row">④ ③에 규칙 한 줄 추가</th>
-                    <td data-label="정답 칸을 맞힌 비율" className="num">100%</td>
-                    <td data-label="검색 1회 비용" className="num">$0.000147</td>
+                    <td data-label="정답 칸을 맞힌 비율" className="num">100%<Meter v={100} on /></td>
+                    <td data-label="검색 1회 비용" className="num">$0.000147<Meter v={24.1} on /></td>
                   </tr>
                 </tbody>
               </table>
@@ -303,52 +312,11 @@ export default function Eoditji() {
               <li>③ 관련 있는 기록만 골라 묻도록 바꿔 비용을 줄였으나 2건이 틀리거나 답이 흔들림. 원인은 “여행 갈 때 챙길 거”처럼 해당하는 물건이 여럿인 질문</li>
               <li>④ “여러 물건을 묻는 말이면 모두 고른다”는 규칙을 넣어 100% 달성. 비용은 ②보다 75.9% 낮음</li>
             </ul>
-            <div className="scroll">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">확인할 것</th>
-                    <th scope="col">성공 기준</th>
-                    <th scope="col">결과</th>
-                    <th scope="col">판정</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th data-label="확인할 것" scope="row">다르게 물어도 찾아 주는가</th>
-                    <td data-label="성공 기준" className="num">85% 이상</td>
-                    <td data-label="결과" className="num">100%</td>
-                    <td data-label="판정">달성</td>
-                  </tr>
-                  <tr>
-                    <th data-label="확인할 것" scope="row">없는 물건을 지어내지 않는가</th>
-                    <td data-label="성공 기준" className="num">0건</td>
-                    <td data-label="결과" className="num">0건</td>
-                    <td data-label="판정">달성</td>
-                  </tr>
-                  <tr>
-                    <th data-label="확인할 것" scope="row">사진에서 물건을 알아보는가</th>
-                    <td data-label="성공 기준" className="num">80% 이상</td>
-                    <td data-label="결과" className="num">77.2% (61/79)</td>
-                    <td data-label="판정">미달</td>
-                  </tr>
-                  <tr>
-                    <th data-label="확인할 것" scope="row">기록 비용</th>
-                    <td data-label="성공 기준" className="num">1센트 이하</td>
-                    <td data-label="결과" className="num">0.55센트</td>
-                    <td data-label="판정">달성</td>
-                  </tr>
-                  <tr>
-                    <th data-label="확인할 것" scope="row">검색 비용</th>
-                    <td data-label="성공 기준" className="num">70% 이상 절감</td>
-                    <td data-label="결과" className="num">75.9% 절감</td>
-                    <td data-label="판정">달성</td>
-                  </tr>
-                </tbody>
-              </table>
+            <div className="desk">
+              <Sheet />
             </div>
             <ul className="pts">
-              <li>사진 인식률은 77.2%로 기준 미달, 보완책으로 AI가 놓친 물건은 사용자가 고치고 추가하는 기능 구현</li>
+              <li>사진 인식률은 77.2%(61/79)로 기준 미달, 보완책으로 AI가 놓친 물건은 사용자가 고치고 추가하는 기능 구현</li>
             </ul>
           </div>
         </div>
