@@ -2,13 +2,9 @@ import Link from "next/link";
 
 export default function Career() {
   return (
-    <section className="proj" id="career">
+    <section className="part career" id="career">
       <div className="wrap">
-        <div className="phead solo">
-          <div>
-            <h2>교육과 경력</h2>
-          </div>
-        </div>
+        <h2>교육과 경력</h2>
         <div className="scroll">
           <table>
             <thead>

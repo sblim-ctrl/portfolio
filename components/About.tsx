@@ -2,13 +2,9 @@ import Link from "next/link";
 
 export default function About() {
   return (
-    <section className="proj" id="about">
+    <section className="part about" id="about">
       <div className="wrap">
-        <div className="phead solo">
-          <div>
-            <h2>소개</h2>
-          </div>
-        </div>
+        <h2>소개</h2>
         <div className="cont">
           <p>
             기준을 먼저 정하고, 정해진 기간 안에 출시까지 해내는 PO입니다. <Link href="/eoditji">어디있지?</Link>는 개발 1일차에 성공 기준 5개를 정하고 혼자 7일 만에 출시까지 했고,{" "}
