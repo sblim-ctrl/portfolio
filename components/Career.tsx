@@ -31,6 +31,11 @@ export default function Career() {
                 <td data-label="한 일">AI 산불 조기 경보 서비스의 탐지 로그 분석</td>
               </tr>
               <tr>
+                <td data-label="기간" className="num">2019.03 – 2022.02</td>
+                <th data-label="이력" scope="row" style={{ width: "auto" }}>공인회계사 시험 준비</th>
+                <td data-label="한 일">회계·세법 등 전 과목 학습</td>
+              </tr>
+              <tr>
                 <td data-label="기간" className="num">2017.03 – 2025.02</td>
                 <th data-label="이력" scope="row" style={{ width: "auto" }}>중앙대학교 경영학과 졸업</th>
                 <td data-label="한 일"></td>
