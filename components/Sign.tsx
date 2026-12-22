@@ -287,7 +287,7 @@ export default function Sign() {
             <span className="lab">결과</span>
           </div>
           <div className="cont">
-            <h3>7명 중 4명 엔딩 도달, 이탈 원인은 조작과 오류</h3>
+            <h3>7명 중 4명 엔딩 도달, 이탈 원인은 조작 불편과 오류</h3>
             <ul className="pts">
               <li>설문의 목적과 구조를 정하고 7명에게 플레이 테스트 진행</li>
             </ul>
