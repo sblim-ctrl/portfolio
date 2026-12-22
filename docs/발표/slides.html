@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>임성범 발표 자료</title>
+<!-- 글자는 docs/발표-뼈대.md와 케이스 페이지, 색과 글꼴은 DESIGN.md의 값만 쓴다. 글자 크기는 60, 44, 32, 28, 24, 18px만 쓴다. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap">
+<style>
+@font-face{font-family:Paperlogy;font-weight:600;font-style:normal;src:url("https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/Paperlogy-6SemiBold.woff2") format("woff2")}
+@page{size:960px 540px;margin:0}
+:root{
+  --paper:#ffffff;--ink:#0c0d12;--ink-2:#5b5e68;--rule:#dcdde2;--wash:#efeff2;--accent:#bc4956;--accent-wash:#fcefe6;--accent-sign:#3c89d2;
+  --font:"Pretendard Variable",Pretendard,sans-serif;
+  --display:Paperlogy,"Pretendard Variable",Pretendard,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:18px;line-height:1.5;word-break:keep-all;-webkit-font-smoothing:antialiased}
+.slide{position:relative;width:960px;height:540px;padding:40px;overflow:hidden;break-after:page}
+.slide:last-child{break-after:auto}
+.n{position:absolute;right:40px;bottom:24px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+.proj{font-weight:600;color:var(--accent)}
+.proj span{color:var(--ink-2)}
+h1{font-family:var(--display);font-weight:600;font-size:44px;line-height:1.25;letter-spacing:-.01em;margin-bottom:20px}
+.head{font-family:var(--display);font-weight:600;font-size:32px;line-height:1.3;letter-spacing:-.01em;margin:4px 0 20px}
+.win{color:var(--accent)}
+/* 한 낱말만 남는 줄을 막음 */
+.head,.say,.box,li,.sub,figcaption,.sheet tbody th{text-wrap:balance}
+.say{font-size:24px}
+.lab{display:block;font-size:18px;font-weight:600;color:var(--ink-2);margin-bottom:4px}
+.sub{color:var(--ink-2)}
+
+.box{padding:16px 20px;border-radius:12px;background:var(--wash)}
+.box.to{background:var(--accent-wash)}
+.to .lab{color:var(--ink)}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:12px}
+.arrow{align-self:center;color:var(--ink-2)}
+.arrow::before{content:"→"}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.stack{display:grid;gap:12px;align-content:start}
+.stack .mark{margin-top:0}
+.lg .box{font-size:24px}
+.box .say,.box .sub{display:block}
+ul{list-style:none}
+li{position:relative;padding-left:16px}
+li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--accent)}
+
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px 8px 0;text-align:left;font-weight:400;vertical-align:middle;border-bottom:1px solid var(--rule)}
+thead th{color:var(--ink-2)}
+tbody tr:last-child>*{border-bottom:0}
+
+/* 1. 사이트 첫 화면에서 카드 위쪽만 */
+.shot{padding:0}
+.shot img{display:block;width:960px;height:540px}
+
+/* 2. 설문 숫자는 28px 글자색, 성과 문장보다 크게 쓰지 않음 */
+.fig{display:flex;align-items:baseline;gap:16px}
+.fig .val{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+.meter{display:block;height:8px;width:280px;margin:8px 0 28px;border-radius:4px;background:var(--wash)}
+.meter span{display:block;height:100%;border-radius:4px;background:var(--ink)}
+
+.mark{margin-top:24px;padding:16px 20px;border-radius:12px;background:var(--accent-wash)}
+/* 3. 제품 화면 */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:40px;align-items:start}
+.app img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px}
+.app figcaption{margin-top:8px;color:var(--ink-2)}
+.app b{font-weight:600;color:var(--ink)}
+
+/* 4, 5. 같은 종이를 같은 자리에 둠. 4번은 결과 칸이 비어 있고 5번에서 손글씨가 채워짐. 그림자는 이 종이에만 */
+.left{width:412px}
+.left .head{margin-bottom:16px}
+.tall{display:flex;flex-direction:column;height:460px}
+.mid{margin:auto 0;padding-bottom:32px}
+.blank .pen{visibility:hidden}
+.desk{position:absolute;top:0;right:0;bottom:0;width:484px;padding-bottom:24px;display:grid;place-items:center;background:var(--accent-wash)}
+.sheet{width:440px;padding:20px 24px 12px;border-radius:4px;background:var(--paper);transform:rotate(1.5deg);box-shadow:0 1px 2px rgba(12,13,18,.06),0 12px 32px rgba(12,13,18,.08)}
+.sheet b{display:block;font-weight:600;color:var(--ink)}
+.sheet figcaption{color:var(--ink-2)}
+.sheet table{margin-top:8px}
+.sheet th,.sheet td{padding:4px 8px 4px 0}
+.sheet tbody td{white-space:nowrap}
+.sheet td:last-child{padding-right:0;white-space:nowrap}
+.pen{display:inline-block;font:400 28px/1 "Nanum Pen Script",cursive;color:var(--accent);white-space:nowrap;transform:rotate(-2deg)}
+
+/* 6 */
+.rules{margin-bottom:28px}
+.sw{display:inline-flex;gap:8px;margin-left:12px;vertical-align:-4px}
+.sw i{width:24px;height:24px;border-radius:6px;border:1px solid var(--rule)}
+
+/* 7 */
+.next{display:grid;grid-template-columns:340px minmax(0,1fr);gap:40px;align-items:start}
+.verdict td:last-child{padding-right:0;text-align:right;white-space:nowrap;color:var(--ink-2)}
+.verdict .no td{color:var(--accent);font-weight:600}
+.soon{display:flex;gap:16px;margin-top:20px;padding:12px 20px;border:1px dashed var(--ink-2);border-radius:12px}
+.soon b{font-weight:600}
+.name{display:flex;align-items:baseline;gap:16px}
+.name .head{margin:0}
+.next .say{margin:4px 0 12px;line-height:1.4}
+.next .lab{margin-top:12px}
+.weeks td:first-child{width:72px;color:var(--ink-2)}
+.weeks td{padding:4px 12px 4px 0;border:0}
+</style>
+</head>
+<body>
+
+<section class="slide shot">
+  <img src="first-screen.png" alt="사이트 첫 화면의 위쪽. 한 줄 소개 '기준을 먼저 정하고 끝까지 출시하는 PO', 이름과 직군, 대표 역량 3개, 어디있지? 성공 기준표">
+</section>
+
+<section class="slide">
+  <p class="proj">어디있지? <span>· 문제</span></p>
+  <p class="head">기록하다 그만두는 것이 아니라, 기록해 본 적이 없었음</p>
+  <p class="fig"><span class="val">85%</span><span class="say">20명 중 17명이 최근 3개월 안에 물건을 찾아 헤맴</span></p>
+  <span class="meter"><span style="width:85%"></span></span>
+  <div class="flow lg">
+    <div class="box"><span class="lab">가설</span>기록이 번거로워서 하다가 그만두는 사람이 가장 많을 것</div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="box"><span class="lab">설문 결과</span>위치를 기록해 본 사람은 20명 중 2명, 지금 기록하는 사람은 0명</div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="box to"><span class="lab">판단</span>찾아 헤매는 불편은 있지만, 기록이라는 해결책은 아직 흔하지 않음</div>
+  </div>
+  <span class="n">2 / 7</span>
+</section>
+
+<section class="slide">
+  <p class="proj">어디있지? <span>· 내 판단</span></p>
+  <p class="head">혼자 기획부터 배포까지 맡고, 첫 대상과 AI가 할 일의 범위를 정함</p>
+  <div class="cols">
+    <div class="stack">
+      <div class="box">
+        <span class="lab">첫 대상: 자취생</span>
+        <ul>
+          <li>물어볼 사람이 없어 서비스가 더 필요함</li>
+          <li>설문에 답한 자취생 7명 모두 정리를 직접 함</li>
+        </ul>
+      </div>
+      <div class="box">
+        <span class="lab">다음 대상: 가족과 사는 사람</span>
+        <ul>
+          <li>초대 링크로 칸을 함께 보는 그룹 공유 기능으로 확장</li>
+        </ul>
+      </div>
+      <p class="say mark">AI는 초안까지만, 확정은 사용자가 함</p>
+    </div>
+    <figure class="app">
+      <img src="../../public/img/eoditji-04.jpg" alt="앱 화면: 찍기. 서랍 사진 아래에 AI가 만든 물건 목록 초안이 확실, 추정, 가려짐으로 나뉘어 있다.">
+      <figcaption><b>찍기</b> 서랍 한 칸을 찍으면 AI가 물건 목록 초안 작성</figcaption>
+    </figure>
+  </div>
+  <span class="n">3 / 7</span>
+</section>
+
+<section class="slide">
+  <div class="left">
+    <p class="proj">어디있지? <span>· 과정</span></p>
+    <p class="head">기준과 정답표는 직접 정하고, 코드는 AI로 작성</p>
+    <div class="stack">
+      <div class="box">
+        <span class="lab">AI가 한 것</span>
+        <ul>
+          <li>코드 작성: Claude Code(말로 시키면 코드를 써 주는 AI 도구)로 작성</li>
+          <li>서비스 안에서: 서랍 사진에서 물건 목록 초안 작성, 찾는 질문에 답변</li>
+        </ul>
+      </div>
+      <div class="box to">
+        <span class="lab">내가 결정한 것</span>
+        <ul>
+          <li>성공 기준 5개, 결과를 본 뒤에는 바꾸지 않기로 함</li>
+          <li>평가에 쓸 질문 30건과 정답표 (보이는 물건 79개)</li>
+          <li>AI는 초안까지만, 확정은 사용자가 함</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="desk">
+    <figure class="sheet blank">
+      <figcaption><b>어디있지? 성공 기준</b>개발 1일차에 정하고, 결과를 본 뒤에는 바꾸지 않음</figcaption>
+      <table>
+        <thead><tr><th scope="col">확인할 것</th><th scope="col">1일차에 정한 기준</th><th scope="col">결과</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">다르게 물어도 찾아 주는가</th><td>85% 이상</td><td><span class="pen">100% 달성</span></td></tr>
+          <tr><th scope="row">없는 물건을 지어내지 않는가</th><td>0건</td><td><span class="pen">0건 달성</span></td></tr>
+          <tr><th scope="row">사진에서 물건을 알아보는가</th><td>80% 이상</td><td><span class="pen">77.2% 미달</span></td></tr>
+          <tr><th scope="row">기록 비용</th><td>1센트 이하</td><td><span class="pen">0.55센트 달성</span></td></tr>
+          <tr><th scope="row">검색 비용</th><td>70% 이상 절감</td><td><span class="pen">75.9% 달성</span></td></tr>
+        </tbody>
+      </table>
+    </figure>
+  </div>
+  <span class="n">4 / 7</span>
+</section>
+
+<section class="slide">
+  <div class="left tall">
+    <p class="proj">어디있지? <span>· 결과</span></p>
+    <div class="mid">
+      <p class="head win">정답률 66.7% → 100%,<br>기록 전체를 넣는 방식보다<br>비용 75.9% 절감</p>
+      <p class="sub">사진 인식률은 77.2%(61/79)로 기준 미달, 보완책으로 AI가 놓친 물건은 사용자가 고치고 추가하는 기능 구현</p>
+    </div>
+  </div>
+  <div class="desk">
+    <figure class="sheet">
+      <figcaption><b>어디있지? 성공 기준</b>개발 1일차에 정하고, 결과를 본 뒤에는 바꾸지 않음</figcaption>
+      <table>
+        <thead><tr><th scope="col">확인할 것</th><th scope="col">1일차에 정한 기준</th><th scope="col">결과</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">다르게 물어도 찾아 주는가</th><td>85% 이상</td><td><span class="pen">100% 달성</span></td></tr>
+          <tr><th scope="row">없는 물건을 지어내지 않는가</th><td>0건</td><td><span class="pen">0건 달성</span></td></tr>
+          <tr><th scope="row">사진에서 물건을 알아보는가</th><td>80% 이상</td><td><span class="pen">77.2% 미달</span></td></tr>
+          <tr><th scope="row">기록 비용</th><td>1센트 이하</td><td><span class="pen">0.55센트 달성</span></td></tr>
+          <tr><th scope="row">검색 비용</th><td>70% 이상 절감</td><td><span class="pen">75.9% 달성</span></td></tr>
+        </tbody>
+      </table>
+    </figure>
+  </div>
+  <span class="n">5 / 7</span>
+</section>
+
+<section class="slide">
+  <h1>사이트를 만든 방법</h1>
+  <span class="lab">DESIGN.md 규칙</span>
+  <ul class="say rules">
+    <li>색 3개와 Sign의 강조색 1개<span class="sw" aria-hidden="true"><i style="background:#0c0d12"></i><i style="background:#ffffff"></i><i style="background:#bc4956"></i><i style="background:#3c89d2"></i></span></li>
+    <li>그라데이션은 쓰지 않고 그림자는 기준표 종이 한 곳에만 씀</li>
+  </ul>
+  <span class="lab">AI의 실수 한 건</span>
+  <div class="flow">
+    <div class="box"><span class="lab">Vercel의 표시</span><span class="say">“배포 완료”</span><span class="sub">(Vercel은 사이트를 인터넷 주소로 올려 주는 곳)</span></div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="box"><span class="lab">직접 열어 봄</span><span class="say">첫 화면이 404</span><span class="sub">(404는 페이지를 찾을 수 없다는 표시)</span></div>
+    <div class="arrow" aria-hidden="true"></div>
+    <div class="box to"><span class="lab">고친 것</span>설정 파일에 한 줄을 넣어 다시 올리고, 주소에서 첫 화면이 열리는 것을 확인</div>
+  </div>
+  <span class="n">6 / 7</span>
+</section>
+
+<section class="slide">
+  <h1>다음 3주</h1>
+  <div class="next">
+    <div>
+      <span class="lab">역량 매트릭스의 판정</span>
+      <table class="verdict">
+        <tbody>
+          <tr><td>① 문제 정의</td><td>있음</td></tr>
+          <tr><td>② 우선순위와 범위 결정</td><td>있음</td></tr>
+          <tr><td>③ 가설과 지표로 검증하고 결정</td><td>있음</td></tr>
+          <tr class="no"><td>④ 출시 후 실사용 지표로 개선</td><td>없음</td></tr>
+          <tr><td>⑤ AI로 직접 만들고 결과를 검증</td><td>있음</td></tr>
+        </tbody>
+      </table>
+      <p class="soon"><b>최종 프로젝트</b><span class="sub">준비 중</span></p>
+    </div>
+    <div>
+      <p class="name"><span class="head win">시작이 반</span><span class="sub">초안. 주제는 아직 확정하지 않음</span></p>
+      <p class="say">갖고 있는 책과 강의 가운데 지금 할 한 가지를 <br>공고를 근거로 정해 주고, <br>실행한 것을 이력서 문장으로 잇는 서비스</p>
+      <span class="lab">성공 지표</span>
+      <p>실행률. 추천을 받은 사람 중 그 한 가지를 실제로 시작한 사람의 비율. 목표값과 기한은 결과를 보기 전에 정함</p>
+      <span class="lab">3주 일정 · 2026-12-28 ~ 2027-01-14</span>
+      <table class="weeks">
+        <tbody>
+          <tr><td>1주차</td><td>첫 판을 PO 준비생 6명에게 냄</td></tr>
+          <tr><td>2주차</td><td>사용 기록을 보고 한 가지를 고침</td></tr>
+          <tr><td>3주차</td><td>다른 직군에 열고 다시 잼</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <span class="n">7 / 7</span>
+</section>
+
+</body>
+</html>
