@@ -127,6 +127,15 @@ section[id]{scroll-margin-top:76px}
  .contact dt{color:var(--ink-2)}
  .contact dd{margin:0;font-size:1.125rem;font-weight:500}
 
+/* 첫 페이지 오른쪽의 구획 이동 선. 지금 구획은 길고 강조색, 이름은 올리거나 키보드로 고를 때만 보인다. */
+ .marks{position:fixed;right:0;top:calc(50% + 28px);z-index:4;transform:translateY(-50%)}
+ .marks a{position:relative;display:flex;align-items:center;justify-content:flex-end;width:40px;height:32px;padding-right:12px;text-decoration:none}
+ .marks a::after{content:"";width:20px;height:2px;background:var(--ink-2);transform:scaleX(.5);transform-origin:right;transition:transform .2s var(--ease-out),background-color .15s ease}
+ .marks a[aria-current]::after{background:var(--accent);transform:none}
+ .marks span{position:absolute;right:100%;padding:0 8px;border-radius:4px;background:var(--paper);font-size:.9375rem;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s ease}
+ .marks a:focus-visible span{opacity:1}
+ @media (hover:hover) and (pointer:fine){.marks a:hover span{opacity:1}.marks a:hover::after{transform:none}}
+
 /* 프로젝트 구획 */
  .proj{padding-bottom:72px}
 /* Sign: 페이지 전체가 어두운 책상. 색 이름의 뜻만 뒤집어서 아래 규칙을 그대로 쓴다 */
@@ -272,6 +281,7 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
 @media (prefers-reduced-motion:reduce){
   .btn{transition:background-color .15s ease,color .15s ease}
   .btn:active{transform:none}
+  .marks a::after{transition:background-color .15s ease}
   dialog.zoom figure{transition:opacity .2s ease}
   @starting-style{dialog.zoom[open] figure{transform:none}}
 }
@@ -315,6 +325,7 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .about .wrap{grid-template:"h" "intro" "ai" "tools" / minmax(0,1fr)}
 }
 @media (max-width:900px){
+  .marks{display:none}
   :root{--pad:20px}
   .top nav{gap:4px 12px}
   .top .wrap{gap:4px 12px}
@@ -335,6 +346,7 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .contact dd + dt{margin-top:16px}
 }
 @media print{
+  .marks{display:none}
   /* 인쇄할 때는 Sign도 밝은 색으로 되돌린다 (바탕이 인쇄되지 않으면 흰 글자가 사라진다) */
   .night{--paper:#ffffff;--ink:#0c0d12;--ink-2:#5b5e68;--rule:#dcdde2;--wash:#efeff2}
   dialog.zoom{display:none}

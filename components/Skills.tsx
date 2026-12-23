@@ -4,7 +4,7 @@ import Link from "next/link";
 // 글과 숫자는 케이스 페이지(Eoditji.tsx, Sign.tsx)에 있는 것만 쓴다.
 export default function Skills() {
   return (
-    <section className="part skills">
+    <section className="part skills" id="skills">
       <div className="wrap">
         <h2>대표 역량</h2>
         <ul>
