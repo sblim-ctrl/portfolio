@@ -93,6 +93,7 @@ iframe{display:block;margin:0 auto;border:0;width:${W}px;height:${H - BAR}px;bac
   const ready = async () => {
     await site.evaluate(async () => {
       document.documentElement.style.scrollBehavior = "auto";
+      document.documentElement.style.scrollSnapType = "none"; // 첫 페이지의 구획 멈춤이 프레임별 스크롤을 당기지 않게
       document.documentElement.style.scrollbarWidth = "none";
       const imgs = [...document.querySelectorAll("main img[src]")];
       imgs.forEach((i) => (i.loading = "eager"));
