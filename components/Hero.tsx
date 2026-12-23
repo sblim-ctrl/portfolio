@@ -3,7 +3,7 @@ export default function Hero() {
     <section className="hero">
       <h1>
         <span>기준을 먼저 정하고</span>{" "}
-        <span>끝까지 출시하는 PO</span>
+        <span>결과로 판단하는 PO</span>
       </h1>
       <p>임성범, Product Owner 포트폴리오</p>
       <ul aria-label="대표 역량">
