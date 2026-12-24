@@ -63,7 +63,7 @@ section[id]{scroll-margin-top:76px}
  .sheet{background:var(--paper);border-radius:4px;padding:24px 32px 16px;transform:rotate(1.5deg);box-shadow:0 1px 2px rgba(12,13,18,.06),0 12px 32px rgba(12,13,18,.08)}
  .sheet figcaption{margin:0}
  .sheet figcaption b{display:block;font-size:1.125rem;font-weight:600;color:var(--ink)}
- .sheet table{min-width:0;margin-top:8px;font-size:.9375rem;line-height:1.5;font-variant-numeric:tabular-nums}
+ .sheet table{margin-top:8px;font-size:.9375rem;line-height:1.5;font-variant-numeric:tabular-nums}
  .sheet th,.sheet td{padding:8px 12px 8px 0;vertical-align:middle;font-weight:400}
  .sheet thead th{border-bottom:1px solid var(--rule);white-space:normal}
  .sheet tbody th{width:auto}
@@ -229,9 +229,8 @@ figcaption{color:var(--ink-2);font-size:.9375rem;margin-top:8px;line-height:1.6}
  .ratio .shot img{aspect-ratio:16/9;object-fit:contain;background:#14161a}
 
 /* 표 */
-table.fit{min-width:0}
  .scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;min-width:620px;font-size:1rem;line-height:1.65}
+table{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.65}
 th,td{text-align:left;padding:13px 18px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 thead th{font-size:.9375rem;font-weight:700;color:var(--ink-2);border-bottom:2px solid var(--ink);white-space:nowrap}
 tbody th{font-weight:700;width:11.5rem}
@@ -360,14 +359,13 @@ dialog.zoom::backdrop,dialog.zoom .close{transition:opacity .2s ease}
   .cover,.step.open,.mine,.flow .box,.pair .box{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 
-/* 휴대폰: 표를 행마다 카드로 쌓아 옆으로 밀지 않아도 다 보이게 */
-@media (max-width:600px){
-  .scroll table:not(.fit) td:empty{display:none!important}
-  .scroll table:not(.fit){min-width:0}
-  .scroll table:not(.fit) thead{display:none}
-  .scroll table:not(.fit),.scroll table:not(.fit) tbody,.scroll table:not(.fit) tr{display:block;width:100%}
-  .scroll table:not(.fit) tr{padding:12px 0;border-bottom:1px solid var(--rule)}
-  .scroll table:not(.fit) th,.scroll table:not(.fit) td{display:block;width:auto;padding:2px 0;border:0;white-space:normal}
-  .scroll table:not(.fit) tbody > tr > :first-child{font-weight:700;padding-bottom:4px}
-  .scroll table:not(.fit) [data-label]:not(:first-child)::before{content:attr(data-label);display:block;font-size:.9375rem;font-weight:600;color:var(--ink-2);margin-top:6px}
+/* 휴대폰: 표를 행마다 묶고, 칸 이름은 왼쪽, 값은 오른쪽에 둠. 너비는 %라서 글자를 키워도 값이 눌리지 않음 */
+@media (max-width:660px){
+  .scroll td:empty{display:none!important}
+  .scroll thead{display:none}
+  .scroll table,.scroll tbody,.scroll tr{display:block;width:100%}
+  .scroll tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+  .scroll th,.scroll td{display:table;width:100%!important;border-collapse:separate;border-spacing:0;padding:4px 0;border:0;white-space:normal}
+  .scroll tbody > tr > :first-child{font-weight:700}
+  .scroll [data-label]:not(:first-child)::before{content:attr(data-label);display:table-cell;width:32%;padding-right:12px;font-size:.9375rem;font-weight:400;color:var(--ink-2)}
 }

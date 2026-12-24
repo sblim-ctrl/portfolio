@@ -233,7 +233,7 @@ export default function Sign() {
               <li>스토리는 한 갈래이고, 선택과 행동이 남긴 기록(경계심, 넘긴 것, 맞춘 문장, 신고)이 엔딩을 가름</li>
             </ul>
             <div className="scroll">
-              <table className="fit">
+              <table>
                 <thead>
                   <tr>
                     <th scope="col">엔딩</th>
